@@ -1,0 +1,347 @@
+{
+ "status": 200,
+ "headers": {
+  "content-type": "application/json; charset=utf-8",
+  "x-content-type-options": "nosniff",
+  "x-dayrate-limit-limit": "100000",
+  "x-dayrate-limit-remaining": "99579",
+  "x-dayrate-limit-reset": "17062",
+  "x-rate-limit-limit": "500",
+  "x-rate-limit-remaining": "495",
+  "x-rate-limit-reset": "22"
+ },
+ "body": {
+  "schoolList": [
+   {
+    "lowIncome": {
+     "type": "FRL",
+     "year": 2025,
+     "percent": 5.58,
+     "count": 33,
+     "enrollment": 591,
+     "communityEligibilityLikely": false,
+     "statewideFreeMeals": false
+    },
+    "schoolid": "530039000076",
+    "schoolName": "Medina Elementary School",
+    "phone": "(425) 456-5400",
+    "url": "https://www.schooldigger.com/go/WA/schools/0039000076/school.aspx",
+    "urlCompare": "https://www.schooldigger.com/go/WA/schools/0039000076/search.aspx",
+    "address": {
+     "latLong": {
+      "latitude": 47.6167,
+      "longitude": -122.2338
+     },
+     "street": "8001 NE 8th St.",
+     "city": "Medina",
+     "state": "WA",
+     "stateFull": "Washington",
+     "zip": "98039",
+     "zip4": "4710",
+     "cityURL": "https://www.schooldigger.com/go/WA/city/Medina/search.aspx",
+     "zipURL": "https://www.schooldigger.com/go/WA/zip/98039/search.aspx",
+     "html": "8001 NE 8th St.<br />Medina, WA 98039-4710"
+    },
+    "lowGrade": "PK",
+    "highGrade": "5",
+    "schoolLevel": "Elementary",
+    "isCharterSchool": "No",
+    "isMagnetSchool": "No",
+    "isVirtualSchool": "No",
+    "isTitleISchool": "No",
+    "isTitleISchoolwideSchool": "No",
+    "district": {
+     "districtID": "5300390",
+     "districtName": "Bellevue School District",
+     "url": "https://www.schooldigger.com/go/WA/district/00390/search.aspx",
+     "rankURL": "https://www.schooldigger.com/go/WA/districtrank.aspx"
+    },
+    "county": {
+     "countyName": "King County",
+     "countyURL": "https://www.schooldigger.com/go/WA/county/King+County/search.aspx"
+    },
+    "rankHistory": [
+     {
+      "year": 2026,
+      "rank": 1,
+      "rankOf": 1138,
+      "rankStars": 5,
+      "rankLevel": "Elementary",
+      "rankStatewidePercentage": 99.91,
+      "averageStandardScore": 99.48552
+     },
+     {
+      "year": 2025,
+      "rank": 4,
+      "rankOf": 1160,
+      "rankStars": 5,
+      "rankLevel": "Elementary",
+      "rankStatewidePercentage": 99.66,
+      "averageStandardScore": 98.88629
+     }
+    ],
+    "rankMovement": 3,
+    "schoolYearlyDetails": [
+     {
+      "year": 2025,
+      "numberOfStudents": 591,
+      "percentFreeDiscLunch": 5.58,
+      "percentofAfricanAmericanStudents": 0.34,
+      "percentofAsianStudents": 70.9,
+      "percentofHispanicStudents": 3.21,
+      "percentofIndianStudents": 0,
+      "percentofPacificIslanderStudents": 0,
+      "percentofWhiteStudents": 17.77,
+      "percentofTwoOrMoreRaceStudents": 7.78,
+      "percentofUnspecifiedRaceStudents": null,
+      "teachersFulltime": 27.4,
+      "pupilTeacherRatio": 21.5,
+      "numberofAfricanAmericanStudents": 2,
+      "numberofAsianStudents": 419,
+      "numberofHispanicStudents": 19,
+      "numberofIndianStudents": 0,
+      "numberofPacificIslanderStudents": 0,
+      "numberofWhiteStudents": 105,
+      "numberofTwoOrMoreRaceStudents": 46,
+      "numberofUnspecifiedRaceStudents": null
+     }
+    ],
+    "isPrivate": false,
+    "privateDays": null,
+    "privateHours": null,
+    "privateHasLibrary": null,
+    "privateCoed": null,
+    "privateOrientation": null
+   },
+   {
+    "lowIncome": {
+     "type": "FRL",
+     "year": 2025,
+     "percent": 4.7,
+     "count": 26,
+     "enrollment": 553,
+     "communityEligibilityLikely": false,
+     "statewideFreeMeals": false
+    },
+    "schoolid": "530039000063",
+    "schoolName": "Cherry Crest Elementary School",
+    "phone": "(425) 456-4900",
+    "url": "https://www.schooldigger.com/go/WA/schools/0039000063/school.aspx",
+    "urlCompare": "https://www.schooldigger.com/go/WA/schools/0039000063/search.aspx",
+    "address": {
+     "latLong": {
+      "latitude": 47.6404,
+      "longitude": -122.1738
+     },
+     "street": "12400 N.E. 32nd St.",
+     "city": "Bellevue",
+     "state": "WA",
+     "stateFull": "Washington",
+     "zip": "98005",
+     "zip4": "",
+     "cityURL": "https://www.schooldigger.com/go/WA/city/Bellevue/search.aspx",
+     "zipURL": "https://www.schooldigger.com/go/WA/zip/98005/search.aspx",
+     "html": "12400 N.E. 32nd St.<br />Bellevue, WA 98005"
+    },
+    "lowGrade": "PK",
+    "highGrade": "5",
+    "schoolLevel": "Elementary",
+    "isCharterSchool": "No",
+    "isMagnetSchool": "No",
+    "isVirtualSchool": "No",
+    "isTitleISchool": "No",
+    "isTitleISchoolwideSchool": "No",
+    "district": {
+     "districtID": "5300390",
+     "districtName": "Bellevue School District",
+     "url": "https://www.schooldigger.com/go/WA/district/00390/search.aspx",
+     "rankURL": "https://www.schooldigger.com/go/WA/districtrank.aspx"
+    },
+    "county": {
+     "countyName": "King County",
+     "countyURL": "https://www.schooldigger.com/go/WA/county/King+County/search.aspx"
+    },
+    "rankHistory": [
+     {
+      "year": 2026,
+      "rank": 2,
+      "rankOf": 1138,
+      "rankStars": 5,
+      "rankLevel": "Elementary",
+      "rankStatewidePercentage": 99.82,
+      "averageStandardScore": 99.04883
+     },
+     {
+      "year": 2025,
+      "rank": 15,
+      "rankOf": 1160,
+      "rankStars": 5,
+      "rankLevel": "Elementary",
+      "rankStatewidePercentage": 98.71,
+      "averageStandardScore": 97.40083
+     }
+    ],
+    "rankMovement": 13,
+    "schoolYearlyDetails": [
+     {
+      "year": 2025,
+      "numberOfStudents": 553,
+      "percentFreeDiscLunch": 4.7,
+      "percentofAfricanAmericanStudents": 1.08,
+      "percentofAsianStudents": 71.79,
+      "percentofHispanicStudents": 1.63,
+      "percentofIndianStudents": 0,
+      "percentofPacificIslanderStudents": 0,
+      "percentofWhiteStudents": 18.81,
+      "percentofTwoOrMoreRaceStudents": 6.69,
+      "percentofUnspecifiedRaceStudents": null,
+      "teachersFulltime": 26.2,
+      "pupilTeacherRatio": 21,
+      "numberofAfricanAmericanStudents": 6,
+      "numberofAsianStudents": 397,
+      "numberofHispanicStudents": 9,
+      "numberofIndianStudents": 0,
+      "numberofPacificIslanderStudents": 0,
+      "numberofWhiteStudents": 104,
+      "numberofTwoOrMoreRaceStudents": 37,
+      "numberofUnspecifiedRaceStudents": null
+     }
+    ],
+    "isPrivate": false,
+    "privateDays": null,
+    "privateHours": null,
+    "privateHasLibrary": null,
+    "privateCoed": null,
+    "privateOrientation": null
+   },
+   {
+    "lowIncome": {
+     "type": "FRL",
+     "year": 2025,
+     "percent": 7.69,
+     "count": 57,
+     "enrollment": 741,
+     "communityEligibilityLikely": false,
+     "statewideFreeMeals": false
+    },
+    "schoolid": "530039000087",
+    "schoolName": "Somerset Elementary School",
+    "phone": "(425) 456-5800",
+    "url": "https://www.schooldigger.com/go/WA/schools/0039000087/school.aspx",
+    "urlCompare": "https://www.schooldigger.com/go/WA/schools/0039000087/search.aspx",
+    "address": {
+     "latLong": {
+      "latitude": 47.5632,
+      "longitude": -122.1518
+     },
+     "street": "14100 Somerset Boulevard SE",
+     "city": "Bellevue",
+     "state": "WA",
+     "stateFull": "Washington",
+     "zip": "98006",
+     "zip4": "2399",
+     "cityURL": "https://www.schooldigger.com/go/WA/city/Bellevue/search.aspx",
+     "zipURL": "https://www.schooldigger.com/go/WA/zip/98006/search.aspx",
+     "html": "14100 Somerset Boulevard SE<br />Bellevue, WA 98006-2399"
+    },
+    "lowGrade": "K",
+    "highGrade": "5",
+    "schoolLevel": "Elementary",
+    "isCharterSchool": "No",
+    "isMagnetSchool": "No",
+    "isVirtualSchool": "No",
+    "isTitleISchool": "No",
+    "isTitleISchoolwideSchool": "No",
+    "district": {
+     "districtID": "5300390",
+     "districtName": "Bellevue School District",
+     "url": "https://www.schooldigger.com/go/WA/district/00390/search.aspx",
+     "rankURL": "https://www.schooldigger.com/go/WA/districtrank.aspx"
+    },
+    "county": {
+     "countyName": "King County",
+     "countyURL": "https://www.schooldigger.com/go/WA/county/King+County/search.aspx"
+    },
+    "rankHistory": [
+     {
+      "year": 2026,
+      "rank": 3,
+      "rankOf": 1138,
+      "rankStars": 5,
+      "rankLevel": "Elementary",
+      "rankStatewidePercentage": 99.74,
+      "averageStandardScore": 98.99064
+     },
+     {
+      "year": 2025,
+      "rank": 5,
+      "rankOf": 1160,
+      "rankStars": 5,
+      "rankLevel": "Elementary",
+      "rankStatewidePercentage": 99.57,
+      "averageStandardScore": 98.71386
+     }
+    ],
+    "rankMovement": 2,
+    "schoolYearlyDetails": [
+     {
+      "year": 2025,
+      "numberOfStudents": 741,
+      "percentFreeDiscLunch": 7.69,
+      "percentofAfricanAmericanStudents": 1.08,
+      "percentofAsianStudents": 74.49,
+      "percentofHispanicStudents": 3.78,
+      "percentofIndianStudents": 0,
+      "percentofPacificIslanderStudents": 0,
+      "percentofWhiteStudents": 11.07,
+      "percentofTwoOrMoreRaceStudents": 9.58,
+      "percentofUnspecifiedRaceStudents": null,
+      "teachersFulltime": 38.6,
+      "pupilTeacherRatio": 19.1,
+      "numberofAfricanAmericanStudents": 8,
+      "numberofAsianStudents": 552,
+      "numberofHispanicStudents": 28,
+      "numberofIndianStudents": 0,
+      "numberofPacificIslanderStudents": 0,
+      "numberofWhiteStudents": 82,
+      "numberofTwoOrMoreRaceStudents": 71,
+      "numberofUnspecifiedRaceStudents": null
+     }
+    ],
+    "isPrivate": false,
+    "privateDays": null,
+    "privateHours": null,
+    "privateHasLibrary": null,
+    "privateCoed": null,
+    "privateOrientation": null
+   }
+  ],
+  "rankYear": 2026,
+  "rankYearCompare": 2025,
+  "rankYearsAvailable": [
+   2026,
+   2025,
+   2024,
+   2023,
+   2022,
+   2021,
+   2019,
+   2018,
+   2017,
+   2016,
+   2015,
+   2013,
+   2012,
+   2011,
+   2010,
+   2009,
+   2008,
+   2007,
+   2006,
+   2005,
+   2004
+  ],
+  "numberOfSchools": 1107,
+  "numberOfPages": 111
+ }
+}

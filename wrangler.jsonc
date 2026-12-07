@@ -1,0 +1,59 @@
+/**
+ * sd-mcp: the SchoolDigger MCP server (Cloudflare Worker).
+ * Direct-key mode (X-API-Key) and OAuth sign-in on /mcp. Run locally with `npx wrangler dev`.
+ * Secrets (never in this file): THREESCALE_SERVICE_TOKEN (preferred) or THREESCALE_PROVIDER_KEY,
+ * and COOKIE_SECRET. Locally they come from the gitignored .dev.vars; deployed, from `wrangler secret put`.
+ * Local-only var ACCESS_TOKEN_TTL (seconds, at least 60) is passed with `wrangler dev --var` for the
+ * OAuth refresh test; it is not set here, so deployed access tokens last the library default (1 hour).
+ */
+{
+	"$schema": "node_modules/wrangler/config-schema.json",
+	"name": "sd-mcp",
+	"main": "src/worker.ts",
+	"compatibility_date": "2026-12-01",
+	// global_fetch_strictly_public: required by workers-oauth-provider for Client ID Metadata Documents
+	// (SSRF protection: outbound fetches always go out over the public internet).
+	"compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
+	"workers_dev": true,
+	"vars": {
+		"THREESCALE_SERVICE_ID": "2555417737335",
+		"API_BASE": "https://api.schooldigger.com"
+	},
+	// Failed key checks (sign-in page and direct keys): 10 a minute per client IP (R6, R7).
+	"ratelimits": [
+		{
+			"name": "FAILED_AUTH_LIMITER",
+			"namespace_id": "3101",
+			"simple": { "limit": 10, "period": 60 }
+		}
+	],
+	// workers-oauth-provider token store (grants, hashed tokens, encrypted props, DCR clients).
+	// PLACEHOLDER id: `wrangler dev` uses a local KV store whatever the id is. The real id of the
+	// `sd-mcp-oauth` namespace is filled in by whoever creates it, before the first deploy.
+	"kv_namespaces": [
+		{ "binding": "OAUTH_KV", "id": "2114fade7e1b46bcb22b9e4a68848ac7" }
+	],
+	// Observability (R9). The API and 3scale take keys only as query parameters, so no subrequest URL
+	// may ever be recorded.
+	// - Traces OFF: fetch spans record url.full and url.query
+	//   (https://developers.cloudflare.com/workers/observability/traces/spans-and-attributes/), and no
+	//   documented setting redacts subrequest URLs.
+	// - Invocation logs OFF: they record the incoming request URL
+	//   (https://developers.cloudflare.com/workers/observability/logs/workers-logs/).
+	// - Logs ON: Workers Logs holds "invocation logs, custom logs, errors, and uncaught exceptions"
+	//   (same page); with invocation logs off that is our own console.log lines (src/log.ts, fixed
+	//   fields only) and errors, and every fetch error is rethrown with a fixed message.
+	// - redact_query_string: "Whether query strings are removed from request URLs in logs and traces"
+	//   (https://developers.cloudflare.com/api/resources/workers/subresources/scripts/subresources/settings/methods/edit/);
+	//   on as a second guard, not relied on.
+	// - Real-time Issues OFF (they collect exceptions).
+	// Verify after each deploy that changes this block: deploy with sentinel secrets and search Workers Logs for them.
+	"observability": {
+		"enabled": true,
+		"head_sampling_rate": 1,
+		"redact_query_string": true,
+		"issues": { "enabled": false },
+		"logs": { "enabled": true, "invocation_logs": false },
+		"traces": { "enabled": false }
+	}
+}

@@ -1,0 +1,19 @@
+{
+ "status": 400,
+ "headers": {
+  "content-type": "text/plain; charset=utf-8",
+  "x-content-type-options": "nosniff",
+  "x-dayrate-limit-limit": "5000",
+  "x-dayrate-limit-remaining": "4975",
+  "x-dayrate-limit-reset": "17070",
+  "x-rate-limit-limit": "100",
+  "x-rate-limit-remaining": "93",
+  "x-rate-limit-reset": "30"
+ },
+ "body": {
+  "code": 400,
+  "message": "Bad Request",
+  "description": "'nearAddress' is available at the Pro and Enterprise levels",
+  "help": "For documentation, please see https://developer.schooldigger.com/docs/ or Email us at api@schooldigger.com"
+ }
+}

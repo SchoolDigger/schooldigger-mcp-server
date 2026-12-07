@@ -1,0 +1,86 @@
+{
+ "status": 200,
+ "headers": {
+  "content-type": "application/json; charset=utf-8",
+  "x-content-type-options": "nosniff",
+  "x-dayrate-limit-limit": "5000",
+  "x-dayrate-limit-remaining": "4980",
+  "x-dayrate-limit-reset": "17071",
+  "x-rate-limit-limit": "100",
+  "x-rate-limit-remaining": "98",
+  "x-rate-limit-reset": "31"
+ },
+ "body": {
+  "testScores": null,
+  "districtID": "5307920",
+  "districtName": "Shoreline School District",
+  "phone": "(206) 393-4203",
+  "url": "https://www.schooldigger.com/go/WA/district/07920/search.aspx",
+  "address": {
+   "street": "18560 1st Ave NE",
+   "city": "Shoreline",
+   "state": "WA",
+   "stateFull": "Washington",
+   "zip": "98155",
+   "zip4": "2118",
+   "cityURL": "https://www.schooldigger.com/go/WA/city/Shoreline/search.aspx",
+   "zipURL": "https://www.schooldigger.com/go/WA/zip/98155/search.aspx",
+   "html": "18560 1st Ave NE<br />Shoreline, WA 98155-2118"
+  },
+  "lowGrade": "PK",
+  "highGrade": "12",
+  "numberTotalSchools": 17,
+  "numberPrimarySchools": 11,
+  "numberMiddleSchools": 2,
+  "numberHighSchools": 2,
+  "numberAlternativeSchools": 2,
+  "county": {
+   "countyName": "King County",
+   "countyURL": "https://www.schooldigger.com/go/WA/county/King+County/search.aspx"
+  },
+  "rankHistory": [
+   {
+    "year": 2026,
+    "rank": 16,
+    "rankOf": 238,
+    "rankStars": 5,
+    "rankStatewidePercentage": 93.28,
+    "rankScore": 0.8103731
+   },
+   {
+    "year": 2025,
+    "rank": 14,
+    "rankOf": 247,
+    "rankStars": 5,
+    "rankStatewidePercentage": 94.33,
+    "rankScore": 0.8221344
+   }
+  ],
+  "districtYearlyDetails": [
+   {
+    "year": 2025,
+    "numberOfStudents": 9717,
+    "numberOfSpecialEdStudents": null,
+    "numberOfEnglishLanguageLearnerStudents": null,
+    "numberOfTeachers": 482.6,
+    "numberOfTeachersPK": 5.6,
+    "numberOfTeachersK": 40.4,
+    "numberOfTeachersElementary": 208.2,
+    "numberOfTeachersSecondary": 228.2,
+    "numberOfAids": 82.7,
+    "numberOfCoordsSupervisors": 35.8,
+    "numberOfGuidanceElem": 9.7,
+    "numberOfGuidanceSecondary": 18,
+    "numberOfGuidanceTotal": 0,
+    "numberOfLibrarians": 9.4,
+    "numberOfLibraryStaff": 0,
+    "numberOfLEAAdministrators": 11,
+    "numberOfLEASupportStaff": 28.8,
+    "numberOfSchoolAdministrators": 23.8,
+    "numberOfSchoolAdminSupportStaff": 34,
+    "numberOfStudentSupportStaff": 27.4,
+    "numberOfOtherSupportStaff": 191.4
+   }
+  ]
+ }
+}

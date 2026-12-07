@@ -1,0 +1,415 @@
+{
+ "status": 200,
+ "headers": {
+  "content-type": "application/json; charset=utf-8",
+  "x-content-type-options": "nosniff",
+  "x-dayrate-limit-limit": "5000",
+  "x-dayrate-limit-remaining": "4981",
+  "x-dayrate-limit-reset": "17072",
+  "x-rate-limit-limit": "100",
+  "x-rate-limit-remaining": "99",
+  "x-rate-limit-reset": "32"
+ },
+ "body": {
+  "lowIncome": {
+   "type": "FRL",
+   "year": 2025,
+   "percent": 26.72,
+   "count": 101,
+   "enrollment": 378,
+   "communityEligibilityLikely": false,
+   "statewideFreeMeals": false
+  },
+  "vaccination": {
+   "source": {
+    "id": 35,
+    "agency": "Washington State Department of Health",
+    "url": "https://doh.wa.gov/data-and-statistical-reports/washington-tracking-network-wtn/school-immunization/dashboard",
+    "headlineLabel": "Kindergartners complete for all required immunizations",
+    "suppressionNote": "WA DOH leaves out groups with fewer than 10 students.",
+    "districtScope": "publicAndPrivate"
+   },
+   "headline": {
+    "year": 2026,
+    "grade": "KG",
+    "gradeName": "Kindergarten",
+    "antigen": {
+     "code": "ALL",
+     "name": "All required vaccines"
+    },
+    "status": {
+     "code": "IMMUNIZED",
+     "name": "Fully immunized"
+    },
+    "label": "Kindergartners complete for all required immunizations",
+    "level": "school",
+    "value": {
+     "status": "exact",
+     "pct": 96.491
+    },
+    "students": 55,
+    "studentsTotal": 57,
+    "exemptionRate": 0,
+    "exemptionAntigen": {
+     "code": "ALL",
+     "name": "All required vaccines"
+    }
+   },
+   "districtName": "Shoreline School District",
+   "countyName": "King County",
+   "stateName": "Washington",
+   "yearsAvailable": [
+    2026,
+    2025,
+    2024,
+    2023,
+    2022,
+    2021,
+    2020,
+    2019,
+    2018,
+    2017,
+    2016
+   ],
+   "gradesAvailable": [
+    {
+     "code": "KG",
+     "name": "Kindergarten"
+    },
+    {
+     "code": "06",
+     "name": "6th Grade"
+    },
+    {
+     "code": "14",
+     "name": "All grades"
+    }
+   ],
+   "detailIncluded": false,
+   "figures": [
+    {
+     "year": 2026,
+     "grade": "KG",
+     "antigen": "ALL",
+     "status": "IMMUNIZED",
+     "school": {
+      "status": "exact",
+      "pct": 96.491,
+      "students": 55,
+      "studentsTotal": 57
+     },
+     "district": {
+      "status": "exact",
+      "pct": 90.385,
+      "students": 752,
+      "studentsTotal": 832
+     },
+     "county": {
+      "status": "exact",
+      "pct": 88.236,
+      "students": 18533,
+      "studentsTotal": 21004
+     },
+     "state": {
+      "status": "exact",
+      "pct": 86.49,
+      "students": 64830,
+      "studentsTotal": 74957
+     }
+    },
+    {
+     "year": 2026,
+     "grade": "KG",
+     "antigen": "ALL",
+     "status": "CONDITIONAL",
+     "school": {
+      "status": "exact",
+      "pct": 0,
+      "students": 0,
+      "studentsTotal": 57
+     },
+     "district": {
+      "status": "exact",
+      "pct": 0.361,
+      "students": 3,
+      "studentsTotal": 832
+     },
+     "county": {
+      "status": "exact",
+      "pct": 1.233,
+      "students": 259,
+      "studentsTotal": 21004
+     },
+     "state": {
+      "status": "exact",
+      "pct": 0.981,
+      "students": 735,
+      "studentsTotal": 74957
+     }
+    },
+    {
+     "year": 2026,
+     "grade": "KG",
+     "antigen": "ALL",
+     "status": "NOT_UP_TO_DATE",
+     "school": {
+      "status": "exact",
+      "pct": 3.509,
+      "students": 2,
+      "studentsTotal": 57
+     },
+     "district": {
+      "status": "exact",
+      "pct": 6.37,
+      "students": 53,
+      "studentsTotal": 832
+     },
+     "county": {
+      "status": "exact",
+      "pct": 7.318,
+      "students": 1537,
+      "studentsTotal": 21004
+     },
+     "state": {
+      "status": "exact",
+      "pct": 7.286,
+      "students": 5461,
+      "studentsTotal": 74957
+     }
+    },
+    {
+     "year": 2026,
+     "grade": "KG",
+     "antigen": "ALL",
+     "status": "EXEMPT_ANY",
+     "school": {
+      "status": "exact",
+      "pct": 0,
+      "students": 0,
+      "studentsTotal": 57
+     },
+     "district": {
+      "status": "exact",
+      "pct": 2.885,
+      "students": 24,
+      "studentsTotal": 832
+     },
+     "county": {
+      "status": "exact",
+      "pct": 3.214,
+      "students": 675,
+      "studentsTotal": 21004
+     },
+     "state": {
+      "status": "exact",
+      "pct": 5.244,
+      "students": 3931,
+      "studentsTotal": 74957
+     }
+    }
+   ],
+   "grades": [
+    {
+     "code": "KG",
+     "name": "Kindergarten"
+    }
+   ],
+   "antigens": [
+    {
+     "code": "ALL",
+     "name": "All required vaccines"
+    },
+    {
+     "code": "DIPHTHERIA",
+     "name": "Diphtheria"
+    },
+    {
+     "code": "TETANUS",
+     "name": "Tetanus"
+    },
+    {
+     "code": "PERTUSSIS",
+     "name": "Pertussis"
+    },
+    {
+     "code": "POLIO",
+     "name": "Polio"
+    },
+    {
+     "code": "MEASLES",
+     "name": "Measles"
+    },
+    {
+     "code": "MUMPS",
+     "name": "Mumps"
+    },
+    {
+     "code": "RUBELLA",
+     "name": "Rubella"
+    },
+    {
+     "code": "HEPB",
+     "name": "Hepatitis B"
+    },
+    {
+     "code": "VARICELLA",
+     "name": "Varicella (chickenpox)"
+    }
+   ],
+   "statuses": [
+    {
+     "code": "IMMUNIZED",
+     "name": "Fully immunized",
+     "group": "coverage"
+    },
+    {
+     "code": "CONDITIONAL",
+     "name": "Conditional / provisional",
+     "group": "other"
+    },
+    {
+     "code": "NOT_UP_TO_DATE",
+     "name": "Not up to date",
+     "group": "other"
+    },
+    {
+     "code": "EXEMPT_ANY",
+     "name": "Any exemption",
+     "group": "exemption"
+    },
+    {
+     "code": "EXEMPT_MEDICAL",
+     "name": "Medical exemption",
+     "group": "exemption"
+    },
+    {
+     "code": "EXEMPT_RELIGIOUS",
+     "name": "Religious exemption",
+     "group": "exemption"
+    },
+    {
+     "code": "EXEMPT_PERSONAL",
+     "name": "Personal belief exemption",
+     "group": "exemption"
+    },
+    {
+     "code": "EXEMPT_RELIG_MEMBER",
+     "name": "Religious membership exemption",
+     "group": "exemption"
+    }
+   ]
+  },
+  "schoolYearlyDetails": [
+   {
+    "freeReducedLunch": {
+     "count": 101,
+     "percent": 26.72
+    },
+    "directCertification": {
+     "count": 71,
+     "percent": 18.78
+    },
+    "year": 2025,
+    "numberOfStudents": 378,
+    "percentFreeDiscLunch": 26.72,
+    "percentofAfricanAmericanStudents": 6.08,
+    "percentofAsianStudents": 11.11,
+    "percentofHispanicStudents": 12.17,
+    "percentofIndianStudents": 0,
+    "percentofPacificIslanderStudents": 0.26,
+    "percentofWhiteStudents": 53.97,
+    "percentofTwoOrMoreRaceStudents": 16.14,
+    "percentofUnspecifiedRaceStudents": 0,
+    "teachersFulltime": 24.5,
+    "pupilTeacherRatio": 15.3,
+    "numberofAfricanAmericanStudents": 23,
+    "numberofAsianStudents": 42,
+    "numberofHispanicStudents": 46,
+    "numberofIndianStudents": 0,
+    "numberofPacificIslanderStudents": 1,
+    "numberofWhiteStudents": 204,
+    "numberofTwoOrMoreRaceStudents": 61,
+    "numberofUnspecifiedRaceStudents": 0
+   }
+  ],
+  "testScores": null,
+  "schoolid": "530792001309",
+  "schoolName": "Lake Forest Park Elementary",
+  "phone": "(206) 393-4130",
+  "url": null,
+  "urlSchoolDigger": "https://www.schooldigger.com/go/WA/schools/0792001309/school.aspx",
+  "urlCompareSchoolDigger": "https://www.schooldigger.com/go/WA/schools/0792001309/search.aspx",
+  "address": {
+   "street": "18500 37th Avenue N.E.",
+   "city": "Lake Forest Park",
+   "state": "WA",
+   "stateFull": "Washington",
+   "zip": "98155",
+   "zip4": "2799",
+   "cityURL": "https://www.schooldigger.com/go/WA/city/Lake+Forest+Park/search.aspx",
+   "zipURL": "https://www.schooldigger.com/go/WA/zip/98155/search.aspx",
+   "html": "18500 37th Avenue N.E.<br />Lake Forest Park, WA 98155-2799"
+  },
+  "locale": "Suburb: Large",
+  "lowGrade": "K",
+  "highGrade": "5",
+  "schoolLevel": "Elementary",
+  "isCharterSchool": "No",
+  "isMagnetSchool": "No",
+  "isVirtualSchool": "No",
+  "isTitleISchool": "No",
+  "isTitleISchoolwideSchool": "No",
+  "isPrivate": false,
+  "privateDays": null,
+  "privateHours": null,
+  "privateHasLibrary": null,
+  "privateCoed": null,
+  "privateOrientation": null,
+  "ncesPrivateSchoolID": null,
+  "district": {
+   "districtID": "5307920",
+   "districtName": "Shoreline School District",
+   "url": "https://www.schooldigger.com/go/WA/district/07920/search.aspx",
+   "rankURL": "https://www.schooldigger.com/go/WA/districtrank.aspx"
+  },
+  "county": {
+   "countyName": "King County",
+   "countyURL": "https://www.schooldigger.com/go/WA/county/King+County/search.aspx"
+  },
+  "reviews": [
+   {
+    "submitDate": "1/24/2009",
+    "numberOfStars": 4,
+    "comment": "My child will be going here in a couple of years, and what I know about the school, neighborhood and families who currently attend is all positive. A very strong PTA and excellent staff. ",
+    "submittedBy": "parent"
+   },
+   {
+    "submitDate": "3/11/2015",
+    "numberOfStars": 5,
+    "comment": "",
+    "submittedBy": "parent"
+   }
+  ],
+  "rankHistory": [
+   {
+    "year": 2026,
+    "rank": 191,
+    "rankOf": 1138,
+    "rankStars": 4,
+    "rankLevel": "Elementary",
+    "rankStatewidePercentage": 83.22,
+    "averageStandardScore": 83.30166
+   },
+   {
+    "year": 2025,
+    "rank": 336,
+    "rankOf": 1160,
+    "rankStars": 4,
+    "rankLevel": "Elementary",
+    "rankStatewidePercentage": 71.03,
+    "averageStandardScore": 67.946
+   }
+  ],
+  "rankMovement": 145
+ }
+}

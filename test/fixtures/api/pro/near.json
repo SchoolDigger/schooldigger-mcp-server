@@ -1,0 +1,466 @@
+{
+ "status": 200,
+ "headers": {
+  "content-type": "application/json; charset=utf-8",
+  "x-content-type-options": "nosniff",
+  "x-rate-limit-limit": "100",
+  "x-rate-limit-remaining": "93",
+  "x-rate-limit-reset": "26"
+ },
+ "body": {
+  "schoolList": [
+   {
+    "vaccination": {
+     "year": 2026,
+     "grade": "KG",
+     "gradeName": "Kindergarten",
+     "antigen": {
+      "code": "ALL",
+      "name": "All required vaccines"
+     },
+     "status": {
+      "code": "IMMUNIZED",
+      "name": "Fully immunized"
+     },
+     "label": "Kindergartners complete for all required immunizations",
+     "level": "school",
+     "value": {
+      "status": "exact",
+      "pct": 91.176
+     },
+     "exemptionRate": 8.824,
+     "exemptionAntigen": {
+      "code": "ALL",
+      "name": "All required vaccines"
+     }
+    },
+    "lowIncome": {
+     "type": "FRL",
+     "year": 2025,
+     "percent": 31.63,
+     "count": 105,
+     "enrollment": 332,
+     "communityEligibilityLikely": false,
+     "statewideFreeMeals": false
+    },
+    "schoolid": "530591000875",
+    "schoolName": "Arrowhead Elementary",
+    "phone": "(425) 408-4000",
+    "url": "https://www.schooldigger.com/go/WA/schools/0591000875/school.aspx",
+    "urlCompare": "https://www.schooldigger.com/go/WA/schools/0591000875/search.aspx",
+    "address": {
+     "latLong": {
+      "latitude": 47.7373,
+      "longitude": -122.2515
+     },
+     "street": "6725 NE Arrowhead DR",
+     "city": "Kenmore",
+     "state": "WA",
+     "stateFull": "Washington",
+     "zip": "98028",
+     "zip4": "4343",
+     "cityURL": "https://www.schooldigger.com/go/WA/city/Kenmore/search.aspx",
+     "zipURL": "https://www.schooldigger.com/go/WA/zip/98028/search.aspx",
+     "html": "6725 NE Arrowhead DR<br />Kenmore, WA 98028-4343"
+    },
+    "distance": 1.67,
+    "lowGrade": "PK",
+    "highGrade": "5",
+    "schoolLevel": "Elementary",
+    "isCharterSchool": "No",
+    "isMagnetSchool": "No",
+    "isVirtualSchool": "No",
+    "isTitleISchool": "No",
+    "isTitleISchoolwideSchool": "No",
+    "district": {
+     "districtID": "5305910",
+     "districtName": "Northshore School District",
+     "url": "https://www.schooldigger.com/go/WA/district/05910/search.aspx",
+     "rankURL": "https://www.schooldigger.com/go/WA/districtrank.aspx"
+    },
+    "county": {
+     "countyName": "King County",
+     "countyURL": "https://www.schooldigger.com/go/WA/county/King+County/search.aspx"
+    },
+    "rankHistory": [
+     {
+      "year": 2026,
+      "rank": 148,
+      "rankOf": 1138,
+      "rankStars": 4,
+      "rankLevel": "Elementary",
+      "rankStatewidePercentage": 86.99,
+      "averageStandardScore": 87.50176
+     },
+     {
+      "year": 2025,
+      "rank": 114,
+      "rankOf": 1160,
+      "rankStars": 5,
+      "rankLevel": "Elementary",
+      "rankStatewidePercentage": 90.17,
+      "averageStandardScore": 89.62771
+     }
+    ],
+    "rankMovement": -34,
+    "schoolYearlyDetails": [
+     {
+      "year": 2025,
+      "numberOfStudents": 332,
+      "percentFreeDiscLunch": 31.63,
+      "percentofAfricanAmericanStudents": 3.01,
+      "percentofAsianStudents": 10.54,
+      "percentofHispanicStudents": 20.78,
+      "percentofIndianStudents": 0,
+      "percentofPacificIslanderStudents": 0.6,
+      "percentofWhiteStudents": 56.33,
+      "percentofTwoOrMoreRaceStudents": 8.73,
+      "percentofUnspecifiedRaceStudents": null,
+      "teachersFulltime": 19.5,
+      "pupilTeacherRatio": 16.9,
+      "numberofAfricanAmericanStudents": 10,
+      "numberofAsianStudents": 35,
+      "numberofHispanicStudents": 69,
+      "numberofIndianStudents": 0,
+      "numberofPacificIslanderStudents": 2,
+      "numberofWhiteStudents": 187,
+      "numberofTwoOrMoreRaceStudents": 29,
+      "numberofUnspecifiedRaceStudents": null
+     },
+     {
+      "year": 2024,
+      "numberOfStudents": 284,
+      "percentFreeDiscLunch": 21.83,
+      "percentofAfricanAmericanStudents": 1.41,
+      "percentofAsianStudents": 10.21,
+      "percentofHispanicStudents": 12.32,
+      "percentofIndianStudents": 0,
+      "percentofPacificIslanderStudents": 0.35,
+      "percentofWhiteStudents": 64.79,
+      "percentofTwoOrMoreRaceStudents": 10.92,
+      "percentofUnspecifiedRaceStudents": null,
+      "teachersFulltime": 20.4,
+      "pupilTeacherRatio": 13.8,
+      "numberofAfricanAmericanStudents": 4,
+      "numberofAsianStudents": 29,
+      "numberofHispanicStudents": 35,
+      "numberofIndianStudents": 0,
+      "numberofPacificIslanderStudents": 1,
+      "numberofWhiteStudents": 184,
+      "numberofTwoOrMoreRaceStudents": 31,
+      "numberofUnspecifiedRaceStudents": null
+     }
+    ],
+    "isPrivate": false,
+    "privateDays": null,
+    "privateHours": null,
+    "privateHasLibrary": null,
+    "privateCoed": null,
+    "privateOrientation": null,
+    "ncesPrivateSchoolID": null
+   },
+   {
+    "vaccination": {
+     "year": 2026,
+     "grade": "KG",
+     "gradeName": "Kindergarten",
+     "antigen": {
+      "code": "ALL",
+      "name": "All required vaccines"
+     },
+     "status": {
+      "code": "IMMUNIZED",
+      "name": "Fully immunized"
+     },
+     "label": "Kindergartners complete for all required immunizations",
+     "level": "school",
+     "value": {
+      "status": "exact",
+      "pct": 98.413
+     },
+     "exemptionRate": 1.587,
+     "exemptionAntigen": {
+      "code": "ALL",
+      "name": "All required vaccines"
+     }
+    },
+    "lowIncome": {
+     "type": "FRL",
+     "year": 2025,
+     "percent": 35.9,
+     "count": 163,
+     "enrollment": 454,
+     "communityEligibilityLikely": false,
+     "statewideFreeMeals": false
+    },
+    "schoolid": "530792001299",
+    "schoolName": "Briarcrest Elementary",
+    "phone": "(206) 393-4170",
+    "url": "https://www.schooldigger.com/go/WA/schools/0792001299/school.aspx",
+    "urlCompare": "https://www.schooldigger.com/go/WA/schools/0792001299/search.aspx",
+    "address": {
+     "latLong": {
+      "latitude": 47.7422,
+      "longitude": -122.2977
+     },
+     "street": "2715 N.E. 158th Street",
+     "city": "Shoreline",
+     "state": "WA",
+     "stateFull": "Washington",
+     "zip": "98155",
+     "zip4": "6443",
+     "cityURL": "https://www.schooldigger.com/go/WA/city/Shoreline/search.aspx",
+     "zipURL": "https://www.schooldigger.com/go/WA/zip/98155/search.aspx",
+     "html": "2715 N.E. 158th Street<br />Shoreline, WA 98155-6443"
+    },
+    "distance": 1.24,
+    "lowGrade": "K",
+    "highGrade": "5",
+    "schoolLevel": "Elementary",
+    "isCharterSchool": "No",
+    "isMagnetSchool": "No",
+    "isVirtualSchool": "No",
+    "isTitleISchool": "Yes",
+    "isTitleISchoolwideSchool": "No",
+    "district": {
+     "districtID": "5307920",
+     "districtName": "Shoreline School District",
+     "url": "https://www.schooldigger.com/go/WA/district/07920/search.aspx",
+     "rankURL": "https://www.schooldigger.com/go/WA/districtrank.aspx"
+    },
+    "county": {
+     "countyName": "King County",
+     "countyURL": "https://www.schooldigger.com/go/WA/county/King+County/search.aspx"
+    },
+    "rankHistory": [
+     {
+      "year": 2026,
+      "rank": 277,
+      "rankOf": 1138,
+      "rankStars": 4,
+      "rankLevel": "Elementary",
+      "rankStatewidePercentage": 75.66,
+      "averageStandardScore": 73.68699
+     },
+     {
+      "year": 2025,
+      "rank": 230,
+      "rankOf": 1160,
+      "rankStars": 4,
+      "rankLevel": "Elementary",
+      "rankStatewidePercentage": 80.17,
+      "averageStandardScore": 78.19671
+     }
+    ],
+    "rankMovement": -47,
+    "schoolYearlyDetails": [
+     {
+      "year": 2025,
+      "numberOfStudents": 454,
+      "percentFreeDiscLunch": 35.9,
+      "percentofAfricanAmericanStudents": 9.25,
+      "percentofAsianStudents": 13.22,
+      "percentofHispanicStudents": 24.23,
+      "percentofIndianStudents": 0.22,
+      "percentofPacificIslanderStudents": 0.22,
+      "percentofWhiteStudents": 42.07,
+      "percentofTwoOrMoreRaceStudents": 10.57,
+      "percentofUnspecifiedRaceStudents": null,
+      "teachersFulltime": 28.1,
+      "pupilTeacherRatio": 16.1,
+      "numberofAfricanAmericanStudents": 42,
+      "numberofAsianStudents": 60,
+      "numberofHispanicStudents": 110,
+      "numberofIndianStudents": 1,
+      "numberofPacificIslanderStudents": 1,
+      "numberofWhiteStudents": 191,
+      "numberofTwoOrMoreRaceStudents": 48,
+      "numberofUnspecifiedRaceStudents": null
+     },
+     {
+      "year": 2024,
+      "numberOfStudents": 467,
+      "percentFreeDiscLunch": 35.97,
+      "percentofAfricanAmericanStudents": 10.71,
+      "percentofAsianStudents": 12.21,
+      "percentofHispanicStudents": 21.84,
+      "percentofIndianStudents": 0.21,
+      "percentofPacificIslanderStudents": 0.21,
+      "percentofWhiteStudents": 45.18,
+      "percentofTwoOrMoreRaceStudents": 9.42,
+      "percentofUnspecifiedRaceStudents": null,
+      "teachersFulltime": 28.7,
+      "pupilTeacherRatio": 16.2,
+      "numberofAfricanAmericanStudents": 50,
+      "numberofAsianStudents": 57,
+      "numberofHispanicStudents": 102,
+      "numberofIndianStudents": 1,
+      "numberofPacificIslanderStudents": 1,
+      "numberofWhiteStudents": 211,
+      "numberofTwoOrMoreRaceStudents": 44,
+      "numberofUnspecifiedRaceStudents": null
+     }
+    ],
+    "isPrivate": false,
+    "privateDays": null,
+    "privateHours": null,
+    "privateHasLibrary": null,
+    "privateCoed": null,
+    "privateOrientation": null,
+    "ncesPrivateSchoolID": null
+   },
+   {
+    "vaccination": {
+     "year": 2026,
+     "grade": "KG",
+     "gradeName": "Kindergarten",
+     "antigen": {
+      "code": "ALL",
+      "name": "All required vaccines"
+     },
+     "status": {
+      "code": "IMMUNIZED",
+      "name": "Fully immunized"
+     },
+     "label": "Kindergartners complete for all required immunizations",
+     "level": "school",
+     "value": {
+      "status": "exact",
+      "pct": 97.143
+     },
+     "exemptionRate": 2.857,
+     "exemptionAntigen": {
+      "code": "ALL",
+      "name": "All required vaccines"
+     }
+    },
+    "lowIncome": {
+     "type": "FRL",
+     "year": 2025,
+     "percent": 33.87,
+     "count": 126,
+     "enrollment": 372,
+     "communityEligibilityLikely": false,
+     "statewideFreeMeals": false
+    },
+    "schoolid": "530792001300",
+    "schoolName": "Brookside Elementary",
+    "phone": "(206) 393-4140",
+    "url": "https://www.schooldigger.com/go/WA/schools/0792001300/school.aspx",
+    "urlCompare": "https://www.schooldigger.com/go/WA/schools/0792001300/search.aspx",
+    "address": {
+     "latLong": {
+      "latitude": 47.7549,
+      "longitude": -122.29
+     },
+     "street": "17447 37th Avenue N.E.",
+     "city": "Lake Forest Park",
+     "state": "WA",
+     "stateFull": "Washington",
+     "zip": "98155",
+     "zip4": "5499",
+     "cityURL": "https://www.schooldigger.com/go/WA/city/Lake+Forest+Park/search.aspx",
+     "zipURL": "https://www.schooldigger.com/go/WA/zip/98155/search.aspx",
+     "html": "17447 37th Avenue N.E.<br />Lake Forest Park, WA 98155-5499"
+    },
+    "distance": 0.58,
+    "lowGrade": "K",
+    "highGrade": "5",
+    "schoolLevel": "Elementary",
+    "isCharterSchool": "No",
+    "isMagnetSchool": "No",
+    "isVirtualSchool": "No",
+    "isTitleISchool": "No",
+    "isTitleISchoolwideSchool": "No",
+    "district": {
+     "districtID": "5307920",
+     "districtName": "Shoreline School District",
+     "url": "https://www.schooldigger.com/go/WA/district/07920/search.aspx",
+     "rankURL": "https://www.schooldigger.com/go/WA/districtrank.aspx"
+    },
+    "county": {
+     "countyName": "King County",
+     "countyURL": "https://www.schooldigger.com/go/WA/county/King+County/search.aspx"
+    },
+    "rankHistory": [
+     {
+      "year": 2026,
+      "rank": 174,
+      "rankOf": 1138,
+      "rankStars": 4,
+      "rankLevel": "Elementary",
+      "rankStatewidePercentage": 84.71,
+      "averageStandardScore": 85.04053
+     },
+     {
+      "year": 2025,
+      "rank": 237,
+      "rankOf": 1160,
+      "rankStars": 4,
+      "rankLevel": "Elementary",
+      "rankStatewidePercentage": 79.57,
+      "averageStandardScore": 77.40657
+     }
+    ],
+    "rankMovement": 63,
+    "schoolYearlyDetails": [
+     {
+      "year": 2025,
+      "numberOfStudents": 372,
+      "percentFreeDiscLunch": 33.87,
+      "percentofAfricanAmericanStudents": 10.75,
+      "percentofAsianStudents": 10.22,
+      "percentofHispanicStudents": 12.9,
+      "percentofIndianStudents": 0,
+      "percentofPacificIslanderStudents": 1.34,
+      "percentofWhiteStudents": 52.96,
+      "percentofTwoOrMoreRaceStudents": 11.83,
+      "percentofUnspecifiedRaceStudents": null,
+      "teachersFulltime": 22.7,
+      "pupilTeacherRatio": 16.3,
+      "numberofAfricanAmericanStudents": 40,
+      "numberofAsianStudents": 38,
+      "numberofHispanicStudents": 48,
+      "numberofIndianStudents": 0,
+      "numberofPacificIslanderStudents": 5,
+      "numberofWhiteStudents": 197,
+      "numberofTwoOrMoreRaceStudents": 44,
+      "numberofUnspecifiedRaceStudents": null
+     },
+     {
+      "year": 2024,
+      "numberOfStudents": 364,
+      "percentFreeDiscLunch": 28.57,
+      "percentofAfricanAmericanStudents": 6.59,
+      "percentofAsianStudents": 8.24,
+      "percentofHispanicStudents": 13.19,
+      "percentofIndianStudents": 0,
+      "percentofPacificIslanderStudents": 1.65,
+      "percentofWhiteStudents": 58.52,
+      "percentofTwoOrMoreRaceStudents": 11.81,
+      "percentofUnspecifiedRaceStudents": null,
+      "teachersFulltime": 20.4,
+      "pupilTeacherRatio": 17.8,
+      "numberofAfricanAmericanStudents": 24,
+      "numberofAsianStudents": 30,
+      "numberofHispanicStudents": 48,
+      "numberofIndianStudents": 0,
+      "numberofPacificIslanderStudents": 6,
+      "numberofWhiteStudents": 213,
+      "numberofTwoOrMoreRaceStudents": 43,
+      "numberofUnspecifiedRaceStudents": null
+     }
+    ],
+    "isPrivate": false,
+    "privateDays": null,
+    "privateHours": null,
+    "privateHasLibrary": null,
+    "privateCoed": null,
+    "privateOrientation": null,
+    "ncesPrivateSchoolID": null
+   }
+  ],
+  "numberOfSchools": 20,
+  "numberOfPages": 2
+ }
+}

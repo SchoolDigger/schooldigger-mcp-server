@@ -1,0 +1,264 @@
+{
+ "status": 200,
+ "headers": {
+  "content-type": "application/json; charset=utf-8",
+  "x-content-type-options": "nosniff",
+  "x-dayrate-limit-limit": "5000",
+  "x-dayrate-limit-remaining": "4976",
+  "x-dayrate-limit-reset": "17070",
+  "x-rate-limit-limit": "100",
+  "x-rate-limit-remaining": "94",
+  "x-rate-limit-reset": "30"
+ },
+ "body": {
+  "rankYear": 2026,
+  "rankYearCompare": 2025,
+  "rankYearsAvailable": [
+   2026,
+   2025,
+   2024,
+   2023,
+   2022,
+   2021,
+   2019,
+   2018,
+   2017,
+   2016,
+   2015,
+   2013,
+   2012,
+   2011,
+   2010,
+   2009,
+   2008,
+   2007,
+   2006,
+   2005,
+   2004
+  ],
+  "numberOfDistricts": 10,
+  "numberOfPages": 1,
+  "districtList": [
+   {
+    "districtID": "5304980",
+    "districtName": "Mercer Island School District",
+    "phone": "(206) 236-3300",
+    "url": "https://www.schooldigger.com/go/WA/district/04980/search.aspx",
+    "address": {
+     "street": "4160 86th Ave SE",
+     "city": "Mercer Island",
+     "state": "WA",
+     "stateFull": "Washington",
+     "zip": "98040",
+     "zip4": "4196",
+     "cityURL": "https://www.schooldigger.com/go/WA/city/Mercer+Island/search.aspx",
+     "zipURL": "https://www.schooldigger.com/go/WA/zip/98040/search.aspx",
+     "html": "4160 86th Ave SE<br />Mercer Island, WA 98040-4196"
+    },
+    "hasBoundary": true,
+    "county": {
+     "countyName": "King County",
+     "countyURL": "https://www.schooldigger.com/go/WA/county/King+County/search.aspx"
+    },
+    "lowGrade": "PK",
+    "highGrade": "12",
+    "numberTotalSchools": 6,
+    "numberPrimarySchools": 4,
+    "numberMiddleSchools": 1,
+    "numberHighSchools": 1,
+    "numberAlternativeSchools": 0,
+    "rankHistory": [
+     {
+      "year": 2026,
+      "rank": 1,
+      "rankOf": 238,
+      "rankStars": 5,
+      "rankStatewidePercentage": 99.58,
+      "rankScore": 0.9828341
+     },
+     {
+      "year": 2025,
+      "rank": 1,
+      "rankOf": 247,
+      "rankStars": 5,
+      "rankStatewidePercentage": 99.6,
+      "rankScore": 0.971863
+     }
+    ],
+    "districtYearlyDetails": [
+     {
+      "year": 2025,
+      "numberOfStudents": 3993,
+      "numberOfSpecialEdStudents": null,
+      "numberOfEnglishLanguageLearnerStudents": null,
+      "numberOfTeachers": 221.9,
+      "numberOfTeachersPK": 1.2,
+      "numberOfTeachersK": 13.2,
+      "numberOfTeachersElementary": 94.9,
+      "numberOfTeachersSecondary": 112.4,
+      "numberOfAids": 39,
+      "numberOfCoordsSupervisors": 27.3,
+      "numberOfGuidanceElem": 0,
+      "numberOfGuidanceSecondary": 10,
+      "numberOfGuidanceTotal": 0,
+      "numberOfLibrarians": 1.2,
+      "numberOfLibraryStaff": 0,
+      "numberOfLEAAdministrators": 5.3,
+      "numberOfLEASupportStaff": 11.2,
+      "numberOfSchoolAdministrators": 9.5,
+      "numberOfSchoolAdminSupportStaff": 19,
+      "numberOfStudentSupportStaff": 12,
+      "numberOfOtherSupportStaff": 70.7
+     }
+    ]
+   },
+   {
+    "districtID": "5300330",
+    "districtName": "Bainbridge Island School District",
+    "phone": "(206) 842-4714",
+    "url": "https://www.schooldigger.com/go/WA/district/00330/search.aspx",
+    "address": {
+     "street": "8489 Madison Ave NE",
+     "city": "Bainbridge Island",
+     "state": "WA",
+     "stateFull": "Washington",
+     "zip": "98110",
+     "zip4": "2999",
+     "cityURL": "https://www.schooldigger.com/go/WA/city/Bainbridge+Island/search.aspx",
+     "zipURL": "https://www.schooldigger.com/go/WA/zip/98110/search.aspx",
+     "html": "8489 Madison Ave NE<br />Bainbridge Island, WA 98110-2999"
+    },
+    "hasBoundary": true,
+    "county": {
+     "countyName": "Kitsap County",
+     "countyURL": "https://www.schooldigger.com/go/WA/county/Kitsap+County/search.aspx"
+    },
+    "lowGrade": "PK",
+    "highGrade": "12",
+    "numberTotalSchools": 10,
+    "numberPrimarySchools": 5,
+    "numberMiddleSchools": 2,
+    "numberHighSchools": 2,
+    "numberAlternativeSchools": 1,
+    "rankHistory": [
+     {
+      "year": 2026,
+      "rank": 2,
+      "rankOf": 238,
+      "rankStars": 5,
+      "rankStatewidePercentage": 99.16,
+      "rankScore": 0.9581651
+     },
+     {
+      "year": 2025,
+      "rank": 2,
+      "rankOf": 247,
+      "rankStars": 5,
+      "rankStatewidePercentage": 99.19,
+      "rankScore": 0.9443846
+     }
+    ],
+    "districtYearlyDetails": [
+     {
+      "year": 2025,
+      "numberOfStudents": 3514,
+      "numberOfSpecialEdStudents": null,
+      "numberOfEnglishLanguageLearnerStudents": null,
+      "numberOfTeachers": 195.2,
+      "numberOfTeachersPK": 2,
+      "numberOfTeachersK": 17.7,
+      "numberOfTeachersElementary": 87.6,
+      "numberOfTeachersSecondary": 87.7,
+      "numberOfAids": 37.9,
+      "numberOfCoordsSupervisors": 6.4,
+      "numberOfGuidanceElem": 4.6,
+      "numberOfGuidanceSecondary": 7.6,
+      "numberOfGuidanceTotal": 0,
+      "numberOfLibrarians": 4.6,
+      "numberOfLibraryStaff": 0,
+      "numberOfLEAAdministrators": 6,
+      "numberOfLEASupportStaff": 14.6,
+      "numberOfSchoolAdministrators": 10.1,
+      "numberOfSchoolAdminSupportStaff": 13.4,
+      "numberOfStudentSupportStaff": 11.7,
+      "numberOfOtherSupportStaff": 83.4
+     }
+    ]
+   },
+   {
+    "districtID": "5303750",
+    "districtName": "Issaquah School District",
+    "phone": "(425) 837-7000",
+    "url": "https://www.schooldigger.com/go/WA/district/03750/search.aspx",
+    "address": {
+     "street": "5150 220th Ave SE",
+     "city": "Issaquah",
+     "state": "WA",
+     "stateFull": "Washington",
+     "zip": "98029",
+     "zip4": "",
+     "cityURL": "https://www.schooldigger.com/go/WA/city/Issaquah/search.aspx",
+     "zipURL": "https://www.schooldigger.com/go/WA/zip/98029/search.aspx",
+     "html": "5150 220th Ave SE<br />Issaquah, WA 98029"
+    },
+    "hasBoundary": true,
+    "county": {
+     "countyName": "King County",
+     "countyURL": "https://www.schooldigger.com/go/WA/county/King+County/search.aspx"
+    },
+    "lowGrade": "PK",
+    "highGrade": "12",
+    "numberTotalSchools": 28,
+    "numberPrimarySchools": 16,
+    "numberMiddleSchools": 6,
+    "numberHighSchools": 5,
+    "numberAlternativeSchools": 1,
+    "rankHistory": [
+     {
+      "year": 2026,
+      "rank": 3,
+      "rankOf": 238,
+      "rankStars": 5,
+      "rankStatewidePercentage": 98.74,
+      "rankScore": 0.9422297
+     },
+     {
+      "year": 2025,
+      "rank": 3,
+      "rankOf": 247,
+      "rankStars": 5,
+      "rankStatewidePercentage": 98.79,
+      "rankScore": 0.93697
+     }
+    ],
+    "districtYearlyDetails": [
+     {
+      "year": 2025,
+      "numberOfStudents": 19098,
+      "numberOfSpecialEdStudents": null,
+      "numberOfEnglishLanguageLearnerStudents": null,
+      "numberOfTeachers": 1041.6,
+      "numberOfTeachersPK": 6,
+      "numberOfTeachersK": 77.7,
+      "numberOfTeachersElementary": 492.8,
+      "numberOfTeachersSecondary": 464.9,
+      "numberOfAids": 329.4,
+      "numberOfCoordsSupervisors": 97,
+      "numberOfGuidanceElem": 16.6,
+      "numberOfGuidanceSecondary": 30.9,
+      "numberOfGuidanceTotal": 0,
+      "numberOfLibrarians": 21.4,
+      "numberOfLibraryStaff": 0,
+      "numberOfLEAAdministrators": 21,
+      "numberOfLEASupportStaff": 51.5,
+      "numberOfSchoolAdministrators": 53,
+      "numberOfSchoolAdminSupportStaff": 85.5,
+      "numberOfStudentSupportStaff": 63.2,
+      "numberOfOtherSupportStaff": 426.5
+     }
+    ]
+   }
+  ],
+  "rankCompareYear": null
+ }
+}

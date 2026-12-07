@@ -1,0 +1,1596 @@
+{
+ "status": 200,
+ "headers": {
+  "content-type": "application/json; charset=utf-8",
+  "x-content-type-options": "nosniff",
+  "x-dayrate-limit-limit": "100000",
+  "x-dayrate-limit-remaining": "99583",
+  "x-dayrate-limit-reset": "17063",
+  "x-rate-limit-limit": "500",
+  "x-rate-limit-remaining": "499",
+  "x-rate-limit-reset": "23"
+ },
+ "body": {
+  "lowIncome": {
+   "type": "FRL",
+   "year": 2025,
+   "percent": 26.72,
+   "count": 101,
+   "enrollment": 378,
+   "communityEligibilityLikely": false,
+   "statewideFreeMeals": false
+  },
+  "vaccination": {
+   "source": {
+    "id": 35,
+    "agency": "Washington State Department of Health",
+    "url": "https://doh.wa.gov/data-and-statistical-reports/washington-tracking-network-wtn/school-immunization/dashboard",
+    "headlineLabel": "Kindergartners complete for all required immunizations",
+    "suppressionNote": "WA DOH leaves out groups with fewer than 10 students.",
+    "districtScope": "publicAndPrivate"
+   },
+   "headline": {
+    "year": 2026,
+    "grade": "KG",
+    "gradeName": "Kindergarten",
+    "antigen": {
+     "code": "ALL",
+     "name": "All required vaccines"
+    },
+    "status": {
+     "code": "IMMUNIZED",
+     "name": "Fully immunized"
+    },
+    "label": "Kindergartners complete for all required immunizations",
+    "level": "school",
+    "value": {
+     "status": "exact",
+     "pct": 96.491
+    },
+    "students": 55,
+    "studentsTotal": 57,
+    "exemptionRate": 0,
+    "exemptionAntigen": {
+     "code": "ALL",
+     "name": "All required vaccines"
+    }
+   },
+   "districtName": "Shoreline School District",
+   "countyName": "King County",
+   "stateName": "Washington",
+   "yearsAvailable": [
+    2026,
+    2025,
+    2024,
+    2023,
+    2022,
+    2021,
+    2020,
+    2019,
+    2018,
+    2017,
+    2016
+   ],
+   "gradesAvailable": [
+    {
+     "code": "KG",
+     "name": "Kindergarten"
+    },
+    {
+     "code": "06",
+     "name": "6th Grade"
+    },
+    {
+     "code": "14",
+     "name": "All grades"
+    }
+   ],
+   "detailIncluded": false,
+   "figures": [
+    {
+     "year": 2026,
+     "grade": "KG",
+     "antigen": "ALL",
+     "status": "IMMUNIZED",
+     "school": {
+      "status": "exact",
+      "pct": 96.491,
+      "students": 55,
+      "studentsTotal": 57
+     },
+     "district": {
+      "status": "exact",
+      "pct": 90.385,
+      "students": 752,
+      "studentsTotal": 832
+     },
+     "county": {
+      "status": "exact",
+      "pct": 88.236,
+      "students": 18533,
+      "studentsTotal": 21004
+     },
+     "state": {
+      "status": "exact",
+      "pct": 86.49,
+      "students": 64830,
+      "studentsTotal": 74957
+     }
+    },
+    {
+     "year": 2026,
+     "grade": "KG",
+     "antigen": "ALL",
+     "status": "CONDITIONAL",
+     "school": {
+      "status": "exact",
+      "pct": 0,
+      "students": 0,
+      "studentsTotal": 57
+     },
+     "district": {
+      "status": "exact",
+      "pct": 0.361,
+      "students": 3,
+      "studentsTotal": 832
+     },
+     "county": {
+      "status": "exact",
+      "pct": 1.233,
+      "students": 259,
+      "studentsTotal": 21004
+     },
+     "state": {
+      "status": "exact",
+      "pct": 0.981,
+      "students": 735,
+      "studentsTotal": 74957
+     }
+    },
+    {
+     "year": 2026,
+     "grade": "KG",
+     "antigen": "ALL",
+     "status": "NOT_UP_TO_DATE",
+     "school": {
+      "status": "exact",
+      "pct": 3.509,
+      "students": 2,
+      "studentsTotal": 57
+     },
+     "district": {
+      "status": "exact",
+      "pct": 6.37,
+      "students": 53,
+      "studentsTotal": 832
+     },
+     "county": {
+      "status": "exact",
+      "pct": 7.318,
+      "students": 1537,
+      "studentsTotal": 21004
+     },
+     "state": {
+      "status": "exact",
+      "pct": 7.286,
+      "students": 5461,
+      "studentsTotal": 74957
+     }
+    },
+    {
+     "year": 2026,
+     "grade": "KG",
+     "antigen": "ALL",
+     "status": "EXEMPT_ANY",
+     "school": {
+      "status": "exact",
+      "pct": 0,
+      "students": 0,
+      "studentsTotal": 57
+     },
+     "district": {
+      "status": "exact",
+      "pct": 2.885,
+      "students": 24,
+      "studentsTotal": 832
+     },
+     "county": {
+      "status": "exact",
+      "pct": 3.214,
+      "students": 675,
+      "studentsTotal": 21004
+     },
+     "state": {
+      "status": "exact",
+      "pct": 5.244,
+      "students": 3931,
+      "studentsTotal": 74957
+     }
+    }
+   ],
+   "grades": [
+    {
+     "code": "KG",
+     "name": "Kindergarten"
+    }
+   ],
+   "antigens": [
+    {
+     "code": "ALL",
+     "name": "All required vaccines"
+    },
+    {
+     "code": "DIPHTHERIA",
+     "name": "Diphtheria"
+    },
+    {
+     "code": "TETANUS",
+     "name": "Tetanus"
+    },
+    {
+     "code": "PERTUSSIS",
+     "name": "Pertussis"
+    },
+    {
+     "code": "POLIO",
+     "name": "Polio"
+    },
+    {
+     "code": "MEASLES",
+     "name": "Measles"
+    },
+    {
+     "code": "MUMPS",
+     "name": "Mumps"
+    },
+    {
+     "code": "RUBELLA",
+     "name": "Rubella"
+    },
+    {
+     "code": "HEPB",
+     "name": "Hepatitis B"
+    },
+    {
+     "code": "VARICELLA",
+     "name": "Varicella (chickenpox)"
+    }
+   ],
+   "statuses": [
+    {
+     "code": "IMMUNIZED",
+     "name": "Fully immunized",
+     "group": "coverage"
+    },
+    {
+     "code": "CONDITIONAL",
+     "name": "Conditional / provisional",
+     "group": "other"
+    },
+    {
+     "code": "NOT_UP_TO_DATE",
+     "name": "Not up to date",
+     "group": "other"
+    },
+    {
+     "code": "EXEMPT_ANY",
+     "name": "Any exemption",
+     "group": "exemption"
+    },
+    {
+     "code": "EXEMPT_MEDICAL",
+     "name": "Medical exemption",
+     "group": "exemption"
+    },
+    {
+     "code": "EXEMPT_RELIGIOUS",
+     "name": "Religious exemption",
+     "group": "exemption"
+    },
+    {
+     "code": "EXEMPT_PERSONAL",
+     "name": "Personal belief exemption",
+     "group": "exemption"
+    },
+    {
+     "code": "EXEMPT_RELIG_MEMBER",
+     "name": "Religious membership exemption",
+     "group": "exemption"
+    }
+   ]
+  },
+  "schoolYearlyDetails": [
+   {
+    "freeReducedLunch": {
+     "count": 101,
+     "percent": 26.72
+    },
+    "directCertification": {
+     "count": 71,
+     "percent": 18.78
+    },
+    "year": 2025,
+    "numberOfStudents": 378,
+    "percentFreeDiscLunch": 26.72,
+    "percentofAfricanAmericanStudents": 6.08,
+    "percentofAsianStudents": 11.11,
+    "percentofHispanicStudents": 12.17,
+    "percentofIndianStudents": 0,
+    "percentofPacificIslanderStudents": 0.26,
+    "percentofWhiteStudents": 53.97,
+    "percentofTwoOrMoreRaceStudents": 16.14,
+    "percentofUnspecifiedRaceStudents": 0,
+    "teachersFulltime": 24.5,
+    "pupilTeacherRatio": 15.3,
+    "numberofAfricanAmericanStudents": 23,
+    "numberofAsianStudents": 42,
+    "numberofHispanicStudents": 46,
+    "numberofIndianStudents": 0,
+    "numberofPacificIslanderStudents": 1,
+    "numberofWhiteStudents": 204,
+    "numberofTwoOrMoreRaceStudents": 61,
+    "numberofUnspecifiedRaceStudents": 0
+   },
+   {
+    "freeReducedLunch": {
+     "count": 106,
+     "percent": 27.04
+    },
+    "directCertification": {
+     "count": 94,
+     "percent": 23.98
+    },
+    "year": 2024,
+    "numberOfStudents": 392,
+    "percentFreeDiscLunch": 27.04,
+    "percentofAfricanAmericanStudents": 6.38,
+    "percentofAsianStudents": 10.71,
+    "percentofHispanicStudents": 12.5,
+    "percentofIndianStudents": 0,
+    "percentofPacificIslanderStudents": 0.26,
+    "percentofWhiteStudents": 55.1,
+    "percentofTwoOrMoreRaceStudents": 14.8,
+    "percentofUnspecifiedRaceStudents": 0,
+    "teachersFulltime": 25.3,
+    "pupilTeacherRatio": 15.4,
+    "numberofAfricanAmericanStudents": 25,
+    "numberofAsianStudents": 42,
+    "numberofHispanicStudents": 49,
+    "numberofIndianStudents": 0,
+    "numberofPacificIslanderStudents": 1,
+    "numberofWhiteStudents": 216,
+    "numberofTwoOrMoreRaceStudents": 58,
+    "numberofUnspecifiedRaceStudents": 0
+   },
+   {
+    "freeReducedLunch": {
+     "count": 122,
+     "percent": 28.64
+    },
+    "directCertification": {
+     "count": 69,
+     "percent": 16.2
+    },
+    "year": 2023,
+    "numberOfStudents": 426,
+    "percentFreeDiscLunch": 28.64,
+    "percentofAfricanAmericanStudents": 6.34,
+    "percentofAsianStudents": 10.8,
+    "percentofHispanicStudents": 10.09,
+    "percentofIndianStudents": 0,
+    "percentofPacificIslanderStudents": 0.23,
+    "percentofWhiteStudents": 58.92,
+    "percentofTwoOrMoreRaceStudents": 13.38,
+    "percentofUnspecifiedRaceStudents": 0,
+    "teachersFulltime": 25.1,
+    "pupilTeacherRatio": 16.9,
+    "numberofAfricanAmericanStudents": 27,
+    "numberofAsianStudents": 46,
+    "numberofHispanicStudents": 43,
+    "numberofIndianStudents": 0,
+    "numberofPacificIslanderStudents": 1,
+    "numberofWhiteStudents": 251,
+    "numberofTwoOrMoreRaceStudents": 57,
+    "numberofUnspecifiedRaceStudents": 0
+   },
+   {
+    "freeReducedLunch": {
+     "count": 102,
+     "percent": 23.45
+    },
+    "directCertification": {
+     "count": 55,
+     "percent": 12.64
+    },
+    "year": 2022,
+    "numberOfStudents": 435,
+    "percentFreeDiscLunch": 23.45,
+    "percentofAfricanAmericanStudents": 5.52,
+    "percentofAsianStudents": 11.26,
+    "percentofHispanicStudents": 10.8,
+    "percentofIndianStudents": 0,
+    "percentofPacificIslanderStudents": 0.23,
+    "percentofWhiteStudents": 60.46,
+    "percentofTwoOrMoreRaceStudents": 11.49,
+    "percentofUnspecifiedRaceStudents": 0,
+    "teachersFulltime": 25.6,
+    "pupilTeacherRatio": 16.9,
+    "numberofAfricanAmericanStudents": 24,
+    "numberofAsianStudents": 49,
+    "numberofHispanicStudents": 47,
+    "numberofIndianStudents": 0,
+    "numberofPacificIslanderStudents": 1,
+    "numberofWhiteStudents": 263,
+    "numberofTwoOrMoreRaceStudents": 50,
+    "numberofUnspecifiedRaceStudents": 0
+   },
+   {
+    "freeReducedLunch": {
+     "count": 0,
+     "percent": 0
+    },
+    "year": 1988,
+    "numberOfStudents": 560,
+    "percentFreeDiscLunch": 0,
+    "percentofAfricanAmericanStudents": 1.07,
+    "percentofAsianStudents": 5.18,
+    "percentofHispanicStudents": 1.43,
+    "percentofIndianStudents": 0.18,
+    "percentofPacificIslanderStudents": null,
+    "percentofWhiteStudents": 92.14,
+    "percentofTwoOrMoreRaceStudents": null,
+    "percentofUnspecifiedRaceStudents": 0,
+    "teachersFulltime": 22,
+    "pupilTeacherRatio": 25.4,
+    "numberofAfricanAmericanStudents": 6,
+    "numberofAsianStudents": 29,
+    "numberofHispanicStudents": 8,
+    "numberofIndianStudents": 1,
+    "numberofPacificIslanderStudents": null,
+    "numberofWhiteStudents": 516,
+    "numberofTwoOrMoreRaceStudents": null,
+    "numberofUnspecifiedRaceStudents": 0
+   }
+  ],
+  "testScores": [
+   {
+    "test": "WASL",
+    "subject": "Math",
+    "year": 2004,
+    "grade": "4",
+    "schoolTestScore": {
+     "percentMetStandard": 78.2
+    },
+    "districtTestScore": {
+     "percentMetStandard": 78
+    },
+    "stateTestScore": {
+     "percentMetStandard": 59.9
+    }
+   },
+   {
+    "test": "WASL",
+    "subject": "Reading",
+    "year": 2004,
+    "grade": "4",
+    "schoolTestScore": {
+     "percentMetStandard": 96.4
+    },
+    "districtTestScore": {
+     "percentMetStandard": 86.4
+    },
+    "stateTestScore": {
+     "percentMetStandard": 74.4
+    }
+   },
+   {
+    "test": "WASL",
+    "subject": "Writing",
+    "year": 2004,
+    "grade": "4",
+    "schoolTestScore": {
+     "percentMetStandard": 78.2
+    },
+    "districtTestScore": {
+     "percentMetStandard": 72.9
+    },
+    "stateTestScore": {
+     "percentMetStandard": 55.8
+    }
+   },
+   {
+    "test": "WASL",
+    "subject": "Science",
+    "year": 2004,
+    "grade": "5",
+    "schoolTestScore": {
+     "percentMetStandard": 47.5
+    },
+    "districtTestScore": {
+     "percentMetStandard": 40.9
+    },
+    "stateTestScore": {
+     "percentMetStandard": 28.2
+    }
+   },
+   {
+    "test": "SBAC",
+    "subject": "English Language Arts",
+    "year": 2025,
+    "grade": "14",
+    "schoolTestScore": {
+     "studentsEligible": 194,
+     "percentMetStandard": 60.62,
+     "percentTier1": 17.01,
+     "percentTier2": 22.16,
+     "percentTier3": 27.32,
+     "percentTier4": 32.99,
+     "percentTier5": 0.52
+    },
+    "districtTestScore": {
+     "studentsEligible": 5011,
+     "percentMetStandard": 68.15,
+     "percentTier1": 14.15,
+     "percentTier2": 16.28,
+     "percentTier3": 29.93,
+     "percentTier4": 35.18,
+     "percentTier5": 4.45
+    },
+    "stateTestScore": {
+     "studentsEligible": 565132,
+     "percentMetStandard": 53.1,
+     "percentTier1": 24.87,
+     "percentTier2": 20.04,
+     "percentTier3": 26.72,
+     "percentTier4": 24.13,
+     "percentTier5": 4.24
+    },
+    "tier1": "Below Basic",
+    "tier2": "Basic",
+    "tier3": "Proficient",
+    "tier4": "Advanced",
+    "tier5": "No Score"
+   },
+   {
+    "test": "SBAC",
+    "subject": "English Language Arts",
+    "year": 2026,
+    "grade": "14",
+    "schoolTestScore": {
+     "studentsEligible": 194,
+     "studentsTested": 194,
+     "percentMetStandard": 62.89,
+     "percentTier1": 18.56,
+     "percentTier2": 18.56,
+     "percentTier3": 27.84,
+     "percentTier4": 35.05
+    },
+    "districtTestScore": {
+     "studentsEligible": 4934,
+     "studentsTested": 4782,
+     "percentMetStandard": 67.38,
+     "percentTier1": 15.75,
+     "percentTier2": 16.88,
+     "percentTier3": 30.53,
+     "percentTier4": 36.85
+    },
+    "stateTestScore": {
+     "studentsEligible": 563427,
+     "studentsTested": 539673,
+     "percentMetStandard": 52.81,
+     "percentTier1": 26.26,
+     "percentTier2": 20.94,
+     "percentTier3": 27.77,
+     "percentTier4": 25.04
+    },
+    "tier1": "Below Basic",
+    "tier2": "Basic",
+    "tier3": "Proficient",
+    "tier4": "Advanced"
+   },
+   {
+    "test": "SBAC",
+    "subject": "English Language Arts",
+    "year": 2025,
+    "grade": "3",
+    "schoolTestScore": {
+     "studentsEligible": 62,
+     "percentMetStandard": 51.61,
+     "percentTier1": 17.74,
+     "percentTier2": 30.65,
+     "percentTier3": 27.42,
+     "percentTier4": 24.19,
+     "percentTier5": 0
+    },
+    "districtTestScore": {
+     "studentsEligible": 726,
+     "percentMetStandard": 67.24,
+     "percentTier1": 14.74,
+     "percentTier2": 16.8,
+     "percentTier3": 21.63,
+     "percentTier4": 43.11,
+     "percentTier5": 3.72
+    },
+    "stateTestScore": {
+     "studentsEligible": 80947,
+     "percentMetStandard": 48.94,
+     "percentTier1": 27.64,
+     "percentTier2": 22.18,
+     "percentTier3": 20.64,
+     "percentTier4": 27.12,
+     "percentTier5": 2.42
+    },
+    "tier1": "Below Basic",
+    "tier2": "Basic",
+    "tier3": "Proficient",
+    "tier4": "Advanced",
+    "tier5": "No Score"
+   },
+   {
+    "test": "SBAC",
+    "subject": "English Language Arts",
+    "year": 2026,
+    "grade": "3",
+    "schoolTestScore": {
+     "studentsEligible": 70,
+     "studentsTested": 70,
+     "percentMetStandard": 62.86,
+     "percentTier1": 22.86,
+     "percentTier2": 14.29,
+     "percentTier3": 22.86,
+     "percentTier4": 40
+    },
+    "districtTestScore": {
+     "studentsEligible": 645,
+     "studentsTested": 638,
+     "percentMetStandard": 68.97,
+     "percentTier1": 15.05,
+     "percentTier2": 15.99,
+     "percentTier3": 22.26,
+     "percentTier4": 46.71
+    },
+    "stateTestScore": {
+     "studentsEligible": 78162,
+     "studentsTested": 76228,
+     "percentMetStandard": 48.84,
+     "percentTier1": 28.75,
+     "percentTier2": 22.41,
+     "percentTier3": 20.76,
+     "percentTier4": 28.07
+    },
+    "tier1": "Below Basic",
+    "tier2": "Basic",
+    "tier3": "Proficient",
+    "tier4": "Advanced"
+   },
+   {
+    "test": "SBAC",
+    "subject": "English Language Arts",
+    "year": 2025,
+    "grade": "4",
+    "schoolTestScore": {
+     "studentsEligible": 68,
+     "percentMetStandard": 64.71,
+     "percentTier1": 19.12,
+     "percentTier2": 16.18,
+     "percentTier3": 22.06,
+     "percentTier4": 42.65,
+     "percentTier5": 0
+    },
+    "districtTestScore": {
+     "studentsEligible": 684,
+     "percentMetStandard": 63.37,
+     "percentTier1": 17.25,
+     "percentTier2": 17.98,
+     "percentTier3": 21.2,
+     "percentTier4": 39.77,
+     "percentTier5": 3.8
+    },
+    "stateTestScore": {
+     "studentsEligible": 77738,
+     "percentMetStandard": 50.67,
+     "percentTier1": 29.54,
+     "percentTier2": 18.58,
+     "percentTier3": 20.95,
+     "percentTier4": 28.47,
+     "percentTier5": 2.47
+    },
+    "tier1": "Below Basic",
+    "tier2": "Basic",
+    "tier3": "Proficient",
+    "tier4": "Advanced",
+    "tier5": "No Score"
+   },
+   {
+    "test": "SBAC",
+    "subject": "English Language Arts",
+    "year": 2026,
+    "grade": "4",
+    "schoolTestScore": {
+     "studentsEligible": 63,
+     "studentsTested": 63,
+     "percentMetStandard": 63.49,
+     "percentTier1": 14.29,
+     "percentTier2": 22.22,
+     "percentTier3": 28.57,
+     "percentTier4": 34.92
+    },
+    "districtTestScore": {
+     "studentsEligible": 720,
+     "studentsTested": 704,
+     "percentMetStandard": 67.76,
+     "percentTier1": 15.91,
+     "percentTier2": 16.34,
+     "percentTier3": 24.29,
+     "percentTier4": 43.47
+    },
+    "stateTestScore": {
+     "studentsEligible": 81786,
+     "studentsTested": 79921,
+     "percentMetStandard": 50.43,
+     "percentTier1": 30.12,
+     "percentTier2": 19.45,
+     "percentTier3": 21.52,
+     "percentTier4": 28.91
+    },
+    "tier1": "Below Basic",
+    "tier2": "Basic",
+    "tier3": "Proficient",
+    "tier4": "Advanced"
+   },
+   {
+    "test": "SBAC",
+    "subject": "English Language Arts",
+    "year": 2025,
+    "grade": "5",
+    "schoolTestScore": {
+     "studentsEligible": 64,
+     "percentMetStandard": 65.08,
+     "percentTier1": 14.06,
+     "percentTier2": 20.31,
+     "percentTier3": 32.81,
+     "percentTier4": 31.25,
+     "percentTier5": 1.56
+    },
+    "districtTestScore": {
+     "studentsEligible": 716,
+     "percentMetStandard": 71.45,
+     "percentTier1": 15.22,
+     "percentTier2": 12.57,
+     "percentTier3": 30.17,
+     "percentTier4": 39.39,
+     "percentTier5": 2.65
+    },
+    "stateTestScore": {
+     "studentsEligible": 80392,
+     "percentMetStandard": 54.26,
+     "percentTier1": 26.3,
+     "percentTier2": 18.27,
+     "percentTier3": 26.35,
+     "percentTier4": 26.54,
+     "percentTier5": 2.53
+    },
+    "tier1": "Below Basic",
+    "tier2": "Basic",
+    "tier3": "Proficient",
+    "tier4": "Advanced",
+    "tier5": "No Score"
+   },
+   {
+    "test": "SBAC",
+    "subject": "English Language Arts",
+    "year": 2026,
+    "grade": "5",
+    "schoolTestScore": {
+     "studentsEligible": 61,
+     "studentsTested": 61,
+     "percentMetStandard": 62.3,
+     "percentTier1": 18.03,
+     "percentTier2": 19.67,
+     "percentTier3": 32.79,
+     "percentTier4": 29.51
+    },
+    "districtTestScore": {
+     "studentsEligible": 683,
+     "studentsTested": 670,
+     "percentMetStandard": 66.12,
+     "percentTier1": 18.66,
+     "percentTier2": 15.22,
+     "percentTier3": 27.46,
+     "percentTier4": 38.66
+    },
+    "stateTestScore": {
+     "studentsEligible": 78473,
+     "studentsTested": 76552,
+     "percentMetStandard": 53.87,
+     "percentTier1": 27.35,
+     "percentTier2": 18.78,
+     "percentTier3": 26.37,
+     "percentTier4": 27.5
+    },
+    "tier1": "Below Basic",
+    "tier2": "Basic",
+    "tier3": "Proficient",
+    "tier4": "Advanced"
+   },
+   {
+    "test": "SBAC",
+    "subject": "Math",
+    "year": 2025,
+    "grade": "14",
+    "schoolTestScore": {
+     "studentsEligible": 195,
+     "percentMetStandard": 56.19,
+     "percentTier1": 16.41,
+     "percentTier2": 27.18,
+     "percentTier3": 24.62,
+     "percentTier4": 31.28,
+     "percentTier5": 0.51
+    },
+    "districtTestScore": {
+     "studentsEligible": 5028,
+     "percentMetStandard": 59.16,
+     "percentTier1": 18.56,
+     "percentTier2": 20.17,
+     "percentTier3": 22.83,
+     "percentTier4": 33.25,
+     "percentTier5": 5.19
+    },
+    "stateTestScore": {
+     "studentsEligible": 565688,
+     "percentMetStandard": 42.63,
+     "percentTier1": 32.11,
+     "percentTier2": 22.63,
+     "percentTier3": 18.91,
+     "percentTier4": 21.76,
+     "percentTier5": 4.6
+    },
+    "tier1": "Below Basic",
+    "tier2": "Basic",
+    "tier3": "Proficient",
+    "tier4": "Advanced",
+    "tier5": "No Score"
+   },
+   {
+    "test": "SBAC",
+    "subject": "Math",
+    "year": 2026,
+    "grade": "14",
+    "schoolTestScore": {
+     "studentsEligible": 194,
+     "studentsTested": 194,
+     "percentMetStandard": 69.07,
+     "percentTier1": 12.89,
+     "percentTier2": 18.04,
+     "percentTier3": 33.51,
+     "percentTier4": 35.57
+    },
+    "districtTestScore": {
+     "studentsEligible": 4937,
+     "studentsTested": 4771,
+     "percentMetStandard": 60.05,
+     "percentTier1": 19.66,
+     "percentTier2": 20.29,
+     "percentTier3": 23.89,
+     "percentTier4": 36.16
+    },
+    "stateTestScore": {
+     "studentsEligible": 563559,
+     "studentsTested": 538021,
+     "percentMetStandard": 43.11,
+     "percentTier1": 33.49,
+     "percentTier2": 23.4,
+     "percentTier3": 19.66,
+     "percentTier4": 23.45
+    },
+    "tier1": "Below Basic",
+    "tier2": "Basic",
+    "tier3": "Proficient",
+    "tier4": "Advanced"
+   },
+   {
+    "test": "SBAC",
+    "subject": "Math",
+    "year": 2025,
+    "grade": "3",
+    "schoolTestScore": {
+     "studentsEligible": 62,
+     "percentMetStandard": 48.39,
+     "percentTier1": 16.13,
+     "percentTier2": 35.48,
+     "percentTier3": 25.81,
+     "percentTier4": 22.58,
+     "percentTier5": 0
+    },
+    "districtTestScore": {
+     "studentsEligible": 730,
+     "percentMetStandard": 71.31,
+     "percentTier1": 13.42,
+     "percentTier2": 14.25,
+     "percentTier3": 27.95,
+     "percentTier4": 40.82,
+     "percentTier5": 3.56
+    },
+    "stateTestScore": {
+     "studentsEligible": 81065,
+     "percentMetStandard": 52.5,
+     "percentTier1": 26.33,
+     "percentTier2": 19.97,
+     "percentTier3": 25.78,
+     "percentTier4": 25.38,
+     "percentTier5": 2.54
+    },
+    "tier1": "Below Basic",
+    "tier2": "Basic",
+    "tier3": "Proficient",
+    "tier4": "Advanced",
+    "tier5": "No Score"
+   },
+   {
+    "test": "SBAC",
+    "subject": "Math",
+    "year": 2026,
+    "grade": "3",
+    "schoolTestScore": {
+     "studentsEligible": 70,
+     "studentsTested": 70,
+     "percentMetStandard": 72.86,
+     "percentTier1": 12.86,
+     "percentTier2": 14.29,
+     "percentTier3": 32.86,
+     "percentTier4": 40
+    },
+    "districtTestScore": {
+     "studentsEligible": 645,
+     "studentsTested": 640,
+     "percentMetStandard": 73.28,
+     "percentTier1": 14.06,
+     "percentTier2": 12.66,
+     "percentTier3": 26.72,
+     "percentTier4": 46.56
+    },
+    "stateTestScore": {
+     "studentsEligible": 78200,
+     "studentsTested": 76191,
+     "percentMetStandard": 53.2,
+     "percentTier1": 26.9,
+     "percentTier2": 19.9,
+     "percentTier3": 25.88,
+     "percentTier4": 27.32
+    },
+    "tier1": "Below Basic",
+    "tier2": "Basic",
+    "tier3": "Proficient",
+    "tier4": "Advanced"
+   },
+   {
+    "test": "SBAC",
+    "subject": "Math",
+    "year": 2025,
+    "grade": "4",
+    "schoolTestScore": {
+     "studentsEligible": 68,
+     "percentMetStandard": 66.18,
+     "percentTier1": 10.29,
+     "percentTier2": 23.53,
+     "percentTier3": 29.41,
+     "percentTier4": 36.76,
+     "percentTier5": 0
+    },
+    "districtTestScore": {
+     "studentsEligible": 686,
+     "percentMetStandard": 63.98,
+     "percentTier1": 14.72,
+     "percentTier2": 19.83,
+     "percentTier3": 25.36,
+     "percentTier4": 36.01,
+     "percentTier5": 4.08
+    },
+    "stateTestScore": {
+     "studentsEligible": 77800,
+     "percentMetStandard": 49.58,
+     "percentTier1": 23.7,
+     "percentTier2": 25.43,
+     "percentTier3": 24,
+     "percentTier4": 24.31,
+     "percentTier5": 2.56
+    },
+    "tier1": "Below Basic",
+    "tier2": "Basic",
+    "tier3": "Proficient",
+    "tier4": "Advanced",
+    "tier5": "No Score"
+   },
+   {
+    "test": "SBAC",
+    "subject": "Math",
+    "year": 2026,
+    "grade": "4",
+    "schoolTestScore": {
+     "studentsEligible": 63,
+     "studentsTested": 63,
+     "percentMetStandard": 76.19,
+     "percentTier1": 7.94,
+     "percentTier2": 15.87,
+     "percentTier3": 38.1,
+     "percentTier4": 38.1
+    },
+    "districtTestScore": {
+     "studentsEligible": 721,
+     "studentsTested": 704,
+     "percentMetStandard": 69.32,
+     "percentTier1": 11.51,
+     "percentTier2": 19.18,
+     "percentTier3": 25.14,
+     "percentTier4": 44.18
+    },
+    "stateTestScore": {
+     "studentsEligible": 81794,
+     "studentsTested": 79832,
+     "percentMetStandard": 49.54,
+     "percentTier1": 24.44,
+     "percentTier2": 26.02,
+     "percentTier3": 24.15,
+     "percentTier4": 25.4
+    },
+    "tier1": "Below Basic",
+    "tier2": "Basic",
+    "tier3": "Proficient",
+    "tier4": "Advanced"
+   },
+   {
+    "test": "SBAC",
+    "subject": "Math",
+    "year": 2025,
+    "grade": "5",
+    "schoolTestScore": {
+     "studentsEligible": 65,
+     "percentMetStandard": 53.13,
+     "percentTier1": 23.08,
+     "percentTier2": 23.08,
+     "percentTier3": 18.46,
+     "percentTier4": 33.85,
+     "percentTier5": 1.54
+    },
+    "districtTestScore": {
+     "studentsEligible": 718,
+     "percentMetStandard": 61.26,
+     "percentTier1": 17.55,
+     "percentTier2": 20.06,
+     "percentTier3": 19.5,
+     "percentTier4": 39.97,
+     "percentTier5": 2.92
+    },
+    "stateTestScore": {
+     "studentsEligible": 80427,
+     "percentMetStandard": 43.06,
+     "percentTier1": 31.55,
+     "percentTier2": 23.87,
+     "percentTier3": 16.86,
+     "percentTier4": 25.04,
+     "percentTier5": 2.67
+    },
+    "tier1": "Below Basic",
+    "tier2": "Basic",
+    "tier3": "Proficient",
+    "tier4": "Advanced",
+    "tier5": "No Score"
+   },
+   {
+    "test": "SBAC",
+    "subject": "Math",
+    "year": 2026,
+    "grade": "5",
+    "schoolTestScore": {
+     "studentsEligible": 61,
+     "studentsTested": 61,
+     "percentMetStandard": 57.38,
+     "percentTier1": 18.03,
+     "percentTier2": 24.59,
+     "percentTier3": 29.51,
+     "percentTier4": 27.87
+    },
+    "districtTestScore": {
+     "studentsEligible": 685,
+     "studentsTested": 671,
+     "percentMetStandard": 58.72,
+     "percentTier1": 21.31,
+     "percentTier2": 19.97,
+     "percentTier3": 21.31,
+     "percentTier4": 37.41
+    },
+    "stateTestScore": {
+     "studentsEligible": 78475,
+     "studentsTested": 76467,
+     "percentMetStandard": 43.32,
+     "percentTier1": 32.56,
+     "percentTier2": 24.12,
+     "percentTier3": 17.1,
+     "percentTier4": 26.22
+    },
+    "tier1": "Below Basic",
+    "tier2": "Basic",
+    "tier3": "Proficient",
+    "tier4": "Advanced"
+   },
+   {
+    "test": "WCAS",
+    "subject": "Science",
+    "year": 2025,
+    "grade": "14",
+    "schoolTestScore": {
+     "studentsEligible": 65,
+     "percentMetStandard": 60.94,
+     "percentTier1": 20,
+     "percentTier2": 18.46,
+     "percentTier3": 38.46,
+     "percentTier4": 21.54,
+     "percentTier5": 1.54
+    },
+    "districtTestScore": {
+     "studentsEligible": 2157,
+     "percentMetStandard": 68.21,
+     "percentTier1": 15.16,
+     "percentTier2": 13.82,
+     "percentTier3": 33.38,
+     "percentTier4": 28.79,
+     "percentTier5": 8.85
+    },
+    "stateTestScore": {
+     "studentsEligible": 247923,
+     "percentMetStandard": 49.38,
+     "percentTier1": 25.07,
+     "percentTier2": 19.3,
+     "percentTier3": 27.34,
+     "percentTier4": 15.94,
+     "percentTier5": 12.35
+    },
+    "tier1": "Below Basic",
+    "tier2": "Basic",
+    "tier3": "Proficient",
+    "tier4": "Advanced",
+    "tier5": "No Score"
+   },
+   {
+    "test": "WCAS",
+    "subject": "Science",
+    "year": 2026,
+    "grade": "14",
+    "schoolTestScore": {
+     "studentsEligible": 61,
+     "studentsTested": 61,
+     "percentMetStandard": 70.49,
+     "percentTier1": 13.11,
+     "percentTier2": 16.39,
+     "percentTier3": 47.54,
+     "percentTier4": 22.95
+    },
+    "districtTestScore": {
+     "studentsEligible": 2177,
+     "studentsTested": 2023,
+     "percentMetStandard": 66.49,
+     "percentTier1": 15.72,
+     "percentTier2": 17.8,
+     "percentTier3": 36.88,
+     "percentTier4": 29.61
+    },
+    "stateTestScore": {
+     "studentsEligible": 244199,
+     "studentsTested": 213563,
+     "percentMetStandard": 50.95,
+     "percentTier1": 25.65,
+     "percentTier2": 23.4,
+     "percentTier3": 33.55,
+     "percentTier4": 17.4
+    },
+    "tier1": "Below Basic",
+    "tier2": "Basic",
+    "tier3": "Proficient",
+    "tier4": "Advanced"
+   },
+   {
+    "test": "WCAS",
+    "subject": "Science",
+    "year": 2025,
+    "grade": "5",
+    "schoolTestScore": {
+     "studentsEligible": 65,
+     "percentMetStandard": 60.94,
+     "percentTier1": 20,
+     "percentTier2": 18.46,
+     "percentTier3": 38.46,
+     "percentTier4": 21.54,
+     "percentTier5": 1.54
+    },
+    "districtTestScore": {
+     "studentsEligible": 717,
+     "percentMetStandard": 71.1,
+     "percentTier1": 15.2,
+     "percentTier2": 12.97,
+     "percentTier3": 38.63,
+     "percentTier4": 30.68,
+     "percentTier5": 2.51
+    },
+    "stateTestScore": {
+     "studentsEligible": 80486,
+     "percentMetStandard": 52.82,
+     "percentTier1": 25.24,
+     "percentTier2": 20.68,
+     "percentTier3": 34.57,
+     "percentTier4": 16.84,
+     "percentTier5": 2.68
+    },
+    "tier1": "Below Basic",
+    "tier2": "Basic",
+    "tier3": "Proficient",
+    "tier4": "Advanced",
+    "tier5": "No Score"
+   },
+   {
+    "test": "WCAS",
+    "subject": "Science",
+    "year": 2026,
+    "grade": "5",
+    "schoolTestScore": {
+     "studentsEligible": 61,
+     "studentsTested": 61,
+     "percentMetStandard": 70.49,
+     "percentTier1": 13.11,
+     "percentTier2": 16.39,
+     "percentTier3": 47.54,
+     "percentTier4": 22.95
+    },
+    "districtTestScore": {
+     "studentsEligible": 685,
+     "studentsTested": 675,
+     "percentMetStandard": 68.44,
+     "percentTier1": 17.04,
+     "percentTier2": 14.52,
+     "percentTier3": 42.96,
+     "percentTier4": 25.48
+    },
+    "stateTestScore": {
+     "studentsEligible": 78506,
+     "studentsTested": 76486,
+     "percentMetStandard": 54.85,
+     "percentTier1": 26,
+     "percentTier2": 19.15,
+     "percentTier3": 36.85,
+     "percentTier4": 18
+    },
+    "tier1": "Below Basic",
+    "tier2": "Basic",
+    "tier3": "Proficient",
+    "tier4": "Advanced"
+   }
+  ],
+  "schoolid": "530792001309",
+  "schoolName": "Lake Forest Park Elementary",
+  "phone": "(206) 393-4130",
+  "url": null,
+  "urlSchoolDigger": "https://www.schooldigger.com/go/WA/schools/0792001309/school.aspx",
+  "urlCompareSchoolDigger": "https://www.schooldigger.com/go/WA/schools/0792001309/search.aspx",
+  "address": {
+   "latLong": {
+    "latitude": 47.7631,
+    "longitude": -122.2878
+   },
+   "street": "18500 37th Avenue N.E.",
+   "city": "Lake Forest Park",
+   "state": "WA",
+   "stateFull": "Washington",
+   "zip": "98155",
+   "zip4": "2799",
+   "cityURL": "https://www.schooldigger.com/go/WA/city/Lake+Forest+Park/search.aspx",
+   "zipURL": "https://www.schooldigger.com/go/WA/zip/98155/search.aspx",
+   "html": "18500 37th Avenue N.E.<br />Lake Forest Park, WA 98155-2799"
+  },
+  "locale": "Suburb: Large",
+  "lowGrade": "K",
+  "highGrade": "5",
+  "schoolLevel": "Elementary",
+  "isCharterSchool": "No",
+  "isMagnetSchool": "No",
+  "isVirtualSchool": "No",
+  "isTitleISchool": "No",
+  "isTitleISchoolwideSchool": "No",
+  "isPrivate": false,
+  "privateDays": null,
+  "privateHours": null,
+  "privateHasLibrary": null,
+  "privateCoed": null,
+  "privateOrientation": null,
+  "ncesPrivateSchoolID": null,
+  "district": {
+   "districtID": "5307920",
+   "districtName": "Shoreline School District",
+   "url": "https://www.schooldigger.com/go/WA/district/07920/search.aspx",
+   "rankURL": "https://www.schooldigger.com/go/WA/districtrank.aspx"
+  },
+  "county": {
+   "countyName": "King County",
+   "countyURL": "https://www.schooldigger.com/go/WA/county/King+County/search.aspx"
+  },
+  "reviews": [
+   {
+    "submitDate": "1/24/2009",
+    "numberOfStars": 4,
+    "comment": "My child will be going here in a couple of years, and what I know about the school, neighborhood and families who currently attend is all positive. A very strong PTA and excellent staff. ",
+    "submittedBy": "parent"
+   },
+   {
+    "submitDate": "3/11/2015",
+    "numberOfStars": 5,
+    "comment": "",
+    "submittedBy": "parent"
+   }
+  ],
+  "finance": [
+   {
+    "year": 2025,
+    "spendingPerStudent": 21451.2,
+    "spendingFederalPersonnel": null,
+    "spendingFederalNonPersonnel": null,
+    "spendingStateLocalPersonnel": null,
+    "spendingStateLocalNonPersonnel": null,
+    "spendingPerStudentFederal": 374.2,
+    "spendingPerStudentStateLocal": 21077.1
+   },
+   {
+    "year": 2024,
+    "spendingPerStudent": 20036.2,
+    "spendingFederalPersonnel": null,
+    "spendingFederalNonPersonnel": null,
+    "spendingStateLocalPersonnel": null,
+    "spendingStateLocalNonPersonnel": null,
+    "spendingPerStudentFederal": 346,
+    "spendingPerStudentStateLocal": 19690.2
+   },
+   {
+    "year": 2023,
+    "spendingPerStudent": 19275.4,
+    "spendingFederalPersonnel": null,
+    "spendingFederalNonPersonnel": null,
+    "spendingStateLocalPersonnel": null,
+    "spendingStateLocalNonPersonnel": null,
+    "spendingPerStudentFederal": 296.9,
+    "spendingPerStudentStateLocal": 18978.5
+   },
+   {
+    "year": 2022,
+    "spendingPerStudent": 18358.2,
+    "spendingFederalPersonnel": null,
+    "spendingFederalNonPersonnel": null,
+    "spendingStateLocalPersonnel": null,
+    "spendingStateLocalNonPersonnel": null,
+    "spendingPerStudentFederal": 954.9,
+    "spendingPerStudentStateLocal": 17403.3
+   },
+   {
+    "year": 2021,
+    "spendingPerStudent": 16856.4,
+    "spendingFederalPersonnel": null,
+    "spendingFederalNonPersonnel": null,
+    "spendingStateLocalPersonnel": null,
+    "spendingStateLocalNonPersonnel": null,
+    "spendingPerStudentFederal": 618.1,
+    "spendingPerStudentStateLocal": 16238.3
+   },
+   {
+    "year": 2020,
+    "spendingPerStudent": 11707.3,
+    "spendingFederalPersonnel": null,
+    "spendingFederalNonPersonnel": null,
+    "spendingStateLocalPersonnel": null,
+    "spendingStateLocalNonPersonnel": null,
+    "spendingPerStudentFederal": 143.4,
+    "spendingPerStudentStateLocal": 11563.8
+   },
+   {
+    "year": 2019,
+    "spendingPerStudent": 15375.6,
+    "spendingFederalPersonnel": 473.5,
+    "spendingFederalNonPersonnel": 145.6,
+    "spendingStateLocalPersonnel": 13096,
+    "spendingStateLocalNonPersonnel": 1660.4,
+    "spendingPerStudentFederal": 619.2,
+    "spendingPerStudentStateLocal": 14756.4
+   }
+  ],
+  "graduationRates": null,
+  "dropoutRates": null,
+  "chronicAbsenteeismRates": null,
+  "rankHistory": [
+   {
+    "year": 2026,
+    "rank": 191,
+    "rankOf": 1138,
+    "rankStars": 4,
+    "rankLevel": "Elementary",
+    "rankStatewidePercentage": 83.22,
+    "averageStandardScore": 83.30166
+   },
+   {
+    "year": 2025,
+    "rank": 336,
+    "rankOf": 1160,
+    "rankStars": 4,
+    "rankLevel": "Elementary",
+    "rankStatewidePercentage": 71.03,
+    "averageStandardScore": 67.946
+   },
+   {
+    "year": 2024,
+    "rank": 280,
+    "rankOf": 1168,
+    "rankStars": 4,
+    "rankLevel": "Elementary",
+    "rankStatewidePercentage": 76.03,
+    "averageStandardScore": 74.10729
+   },
+   {
+    "year": 2023,
+    "rank": 239,
+    "rankOf": 1169,
+    "rankStars": 4,
+    "rankLevel": "Elementary",
+    "rankStatewidePercentage": 79.56,
+    "averageStandardScore": 78.368
+   },
+   {
+    "year": 2022,
+    "rank": 200,
+    "rankOf": 1169,
+    "rankStars": 4,
+    "rankLevel": "Elementary",
+    "rankStatewidePercentage": 82.89,
+    "averageStandardScore": 82.10886
+   },
+   {
+    "year": 2021,
+    "rank": 135,
+    "rankOf": 1107,
+    "rankStars": 4,
+    "rankLevel": "Elementary",
+    "rankStatewidePercentage": 87.8,
+    "averageStandardScore": 86.99775
+   },
+   {
+    "year": 2019,
+    "rank": 171,
+    "rankOf": 1130,
+    "rankStars": 4,
+    "rankLevel": "Elementary",
+    "rankStatewidePercentage": 84.87,
+    "averageStandardScore": 82.72578
+   },
+   {
+    "year": 2018,
+    "rank": 184,
+    "rankOf": 1054,
+    "rankStars": 4,
+    "rankLevel": "Elementary",
+    "rankStatewidePercentage": 82.54,
+    "averageStandardScore": 81.3237
+   },
+   {
+    "year": 2017,
+    "rank": 84,
+    "rankOf": 1056,
+    "rankStars": 5,
+    "rankLevel": "Elementary",
+    "rankStatewidePercentage": 92.05,
+    "averageStandardScore": 90.26326
+   },
+   {
+    "year": 2016,
+    "rank": 79,
+    "rankOf": 1053,
+    "rankStars": 5,
+    "rankLevel": "Elementary",
+    "rankStatewidePercentage": 92.5,
+    "averageStandardScore": 90.44144
+   },
+   {
+    "year": 2015,
+    "rank": 122,
+    "rankOf": 1067,
+    "rankStars": 4,
+    "rankLevel": "Elementary",
+    "rankStatewidePercentage": 88.57,
+    "averageStandardScore": 86.00622
+   },
+   {
+    "year": 2013,
+    "rank": 179,
+    "rankOf": 1106,
+    "rankStars": 4,
+    "rankLevel": "Elementary",
+    "rankStatewidePercentage": 83.82,
+    "averageStandardScore": 79.5755
+   },
+   {
+    "year": 2012,
+    "rank": 167,
+    "rankOf": 1097,
+    "rankStars": 4,
+    "rankLevel": "Elementary",
+    "rankStatewidePercentage": 84.78,
+    "averageStandardScore": 79.2341
+   },
+   {
+    "year": 2011,
+    "rank": 326,
+    "rankOf": 1092,
+    "rankStars": 4,
+    "rankLevel": "Elementary",
+    "rankStatewidePercentage": 70.15,
+    "averageStandardScore": 67.6008
+   },
+   {
+    "year": 2010,
+    "rank": 373,
+    "rankOf": 1088,
+    "rankStars": 3,
+    "rankLevel": "Elementary",
+    "rankStatewidePercentage": 65.72,
+    "averageStandardScore": 63.2605
+   },
+   {
+    "year": 2009,
+    "rank": 253,
+    "rankOf": 1072,
+    "rankStars": 4,
+    "rankLevel": "Elementary",
+    "rankStatewidePercentage": 76.4,
+    "averageStandardScore": 72.3901
+   },
+   {
+    "year": 2008,
+    "rank": 135,
+    "rankOf": 1067,
+    "rankStars": 4,
+    "rankLevel": "Elementary",
+    "rankStatewidePercentage": 87.35,
+    "averageStandardScore": 81.4181
+   },
+   {
+    "year": 2007,
+    "rank": 147,
+    "rankOf": 1069,
+    "rankStars": 4,
+    "rankLevel": "Elementary",
+    "rankStatewidePercentage": 86.25,
+    "averageStandardScore": 80.3649
+   },
+   {
+    "year": 2006,
+    "rank": 116,
+    "rankOf": 1051,
+    "rankStars": 4,
+    "rankLevel": "Elementary",
+    "rankStatewidePercentage": 88.96,
+    "averageStandardScore": 83.1081
+   },
+   {
+    "year": 2005,
+    "rank": 244,
+    "rankOf": 1031,
+    "rankStars": 4,
+    "rankLevel": "Elementary",
+    "rankStatewidePercentage": 76.33,
+    "averageStandardScore": 72.938
+   },
+   {
+    "year": 2004,
+    "rank": 59,
+    "rankOf": 1026,
+    "rankStars": 5,
+    "rankLevel": "Elementary",
+    "rankStatewidePercentage": 94.25,
+    "averageStandardScore": 90.24125
+   }
+  ],
+  "rankMovement": 145
+ }
+}
