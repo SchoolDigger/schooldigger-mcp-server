@@ -15,6 +15,8 @@
 	// (SSRF protection: outbound fetches always go out over the public internet).
 	"compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
 	"workers_dev": true,
+	// Go-live 2026-12-07 (Pete's OK): Worker custom domain; Cloudflare creates the DNS record and certificate.
+	"routes": [{ "pattern": "mcp.schooldigger.com", "custom_domain": true }],
 	"vars": {
 		"THREESCALE_SERVICE_ID": "2555417737335",
 		"API_BASE": "https://api.schooldigger.com"

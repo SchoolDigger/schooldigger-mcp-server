@@ -128,11 +128,13 @@ async function main() {
   const html = await page.text();
   const csrf = html.match(/name="csrf" value="([^"]+)"/)?.[1];
   const cookie = page.headers.getSetCookie().map((c) => c.split(";")[0]).join("; ");
+  // On a zone with Cloudflare JavaScript Detections, Cloudflare appends its own inline <script>
+  // (window.__CF$cv$params). Our CSP (default-src 'none') stops it running, so it is ignored here.
   const headersOk =
     page.headers.get("cache-control") === "no-store" &&
     page.headers.get("x-frame-options") === "DENY" &&
     /frame-ancestors 'none'/.test(page.headers.get("content-security-policy") ?? "");
-  if (!check("3. sign-in page (CSRF token, binding cookie, headers, no script)", page.status === 200 && csrf && cookie && headersOk && !/<script/i.test(html), `HTTP ${page.status}`))
+  if (!check("3. sign-in page (CSRF token, binding cookie, headers, no script)", page.status === 200 && csrf && cookie && headersOk && !/<script/i.test(html.replace(/<script>window\.__CF\$cv\$params=[\s\S]*?<\/script>/g, "")), `HTTP ${page.status}`))
     return finish();
   const post = await fetch(as.authorization_endpoint, {
     method: "POST",
