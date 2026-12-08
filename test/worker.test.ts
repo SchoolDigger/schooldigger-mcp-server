@@ -45,6 +45,17 @@ const header = (k: { appId: string; appKey: string }) => ({ "X-API-Key": `${k.ap
 const bearer = (t: string) => ({ Authorization: `Bearer ${t}` });
 const threescaleCalls = () => h.fetches.filter((u) => u.includes("3scale.net")).length;
 
+describe("ChatGPT domain verification", () => {
+  it("serves the token as plain text when set, 404 when not", async () => {
+    const set = makeHarness({ OPENAI_APPS_CHALLENGE: "tok-123" });
+    const r = await set.call("/.well-known/openai-apps-challenge");
+    expect(r.status).toBe(200);
+    expect(await r.text()).toBe("tok-123");
+    const none = makeHarness();
+    expect((await none.call("/.well-known/openai-apps-challenge")).status).toBe(404);
+  });
+});
+
 describe("routing seam", () => {
   it("X-API-Key goes to direct-key mode before the OAuth provider", async () => {
     const r = await mcp(h, header(KEYS.pro), "tools/list");

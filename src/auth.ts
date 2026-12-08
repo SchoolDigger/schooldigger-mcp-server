@@ -20,6 +20,8 @@ export interface Env {
   ACCESS_TOKEN_TTL?: string;
   FAILED_AUTH_LIMITER?: RateLimit;
   OAUTH_KV: KVNamespace;
+  /** ChatGPT apps domain check: the token from OpenAI's dashboard, served at /.well-known/openai-apps-challenge. */
+  OPENAI_APPS_CHALLENGE?: string;
   /** Set by the OAuth provider before it calls our handlers. */
   OAUTH_PROVIDER?: OAuthHelpers;
 }

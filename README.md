@@ -1,8 +1,7 @@
 # SchoolDigger MCP Server
 
-> **Draft (phase B, not live yet).** The hosted server at `https://mcp.schooldigger.com/mcp` is not
-> deployed. Sections marked **TODO** are finished before launch (phase C: developer portal page,
-> privacy notice, client snippets checked against each client's docs).
+**Server URL: `https://mcp.schooldigger.com/mcp`** (Streamable HTTP). Full setup guide:
+[developer.schooldigger.com/mcp](https://developer.schooldigger.com/mcp).
 
 A [Model Context Protocol (MCP)](https://modelcontextprotocol.io) server for the
 [SchoolDigger K-12 School Data API](https://developer.schooldigger.com). It lets AI assistants
@@ -19,7 +18,7 @@ See [plans](https://developer.schooldigger.com/plans).
 
 - *"What are the top-rated elementary schools within 5 miles of 123 Main St, Shoreline WA?"*
 - *"Compare math proficiency at the elementary schools in Lake Forest Park, WA."*
-- *"Show the ranking trend for Lake Forest Park Elementary."*
+- *"How has Shorewood High School's statewide ranking changed over time?"*
 - *"Which school district serves 17401 Ballinger Way NE, Lake Forest Park WA?"*
 
 ## Tools
@@ -63,47 +62,56 @@ Developer plan stops working within 10 minutes.
 claude mcp add --transport http schooldigger https://mcp.schooldigger.com/mcp --header "X-API-Key: YOUR_APP_ID:YOUR_APP_KEY"
 ```
 
-### Cursor
+### Cursor and VS Code
 
-**TODO:** confirm the current `mcp.json` syntax against Cursor's docs before launch.
+Keep the key out of config files: set it once as an environment variable, then restart the editor.
+
+```sh
+# Windows (PowerShell or Command Prompt)
+setx SCHOOLDIGGER_API_KEY "YOUR_APP_ID:YOUR_APP_KEY"
+# macOS / Linux (add to your shell profile)
+export SCHOOLDIGGER_API_KEY="YOUR_APP_ID:YOUR_APP_KEY"
+```
+
+Cursor (`~/.cursor/mcp.json`):
 
 ```json
 {
   "mcpServers": {
     "schooldigger": {
       "url": "https://mcp.schooldigger.com/mcp",
-      "headers": { "X-API-Key": "YOUR_APP_ID:YOUR_APP_KEY" }
+      "headers": { "X-API-Key": "${env:SCHOOLDIGGER_API_KEY}" }
     }
   }
 }
 ```
 
-### VS Code
-
-**TODO:** verify against VS Code's MCP docs before launch.
+VS Code with GitHub Copilot (`~/.copilot/mcp-config.json`, or `.mcp.json` at the workspace root):
 
 ```json
 {
-  "inputs": [
-    { "type": "promptString", "id": "sd-key", "description": "SchoolDigger App ID:App Key", "password": true }
-  ],
-  "servers": {
+  "mcpServers": {
     "schooldigger": {
       "type": "http",
       "url": "https://mcp.schooldigger.com/mcp",
-      "headers": { "X-API-Key": "${input:sd-key}" }
+      "headers": { "X-API-Key": "${SCHOOLDIGGER_API_KEY}" },
+      "tools": ["*"]
     }
   }
 }
 ```
 
+Install buttons and the older VS Code `inputs` format are on the
+[setup guide](https://developer.schooldigger.com/mcp).
+
 ### Claude (claude.ai) and ChatGPT
 
-Add a custom connector with the URL `https://mcp.schooldigger.com/mcp` and sign in with your App ID
-and App Key when asked (in ChatGPT, developer mode). The server supports OAuth 2.1 with PKCE, Client
-ID Metadata Documents and dynamic client registration.
+- **claude.ai / Claude Desktop:** Customize → Connectors → Add custom connector, paste the URL, keep
+  OAuth, then sign in with your App ID and App Key.
+- **ChatGPT:** Plugins → Add custom MCP server, paste the URL, choose OAuth, then sign in.
 
-**TODO (phase D):** links to the Claude Connectors Directory and ChatGPT app listings.
+The server supports OAuth 2.1 with PKCE, Client ID Metadata Documents and dynamic client
+registration. Step-by-step instructions: [setup guide](https://developer.schooldigger.com/mcp).
 
 ## Data notes
 
@@ -111,15 +119,15 @@ ID Metadata Documents and dynamic client registration.
   [ranking methodology](https://www.schooldigger.com/aboutrankingmethodology.aspx).
 - Some test values are ranges or were suppressed by the state to protect student privacy; they are
   returned as status objects, never as made-up exact numbers. See
-  [data quality and suppression](https://developer.schooldigger.com/data-quality-and-suppression-schooldigger-api).
+  [data quality and suppression](https://developer.schooldigger.com/data-quality).
 - Don't compare proficiency rates across states: each state has its own tests.
 
 ## Privacy
 
-**TODO (phase C):** link the privacy notice. The server keeps no prompts and no tool arguments; your
-key is used only to call the SchoolDigger API on your behalf and is never logged. For OAuth
-connections the key is stored encrypted (it can be decrypted only with that connection's token)
-until the sign-in expires (30 days after you sign in; the assistant then asks you to sign in again).
+See the [privacy notice](https://developer.schooldigger.com/privacynotice#mcp-server). The server
+keeps no prompts and no tool arguments; your key is used only to call the SchoolDigger API on your
+behalf and is never logged. For OAuth connections the key is stored encrypted (it can be decrypted
+only with that connection's token) until the connection ends or you remove the connector.
 Usage logs record the tool name, plan, a short hash of the App ID, timing and result size.
 
 ## Development

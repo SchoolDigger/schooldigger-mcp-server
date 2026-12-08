@@ -251,6 +251,12 @@ export default {
   async fetch(request: Request, env: Env, ctx: ExecutionContext): Promise<Response> {
     try {
       const url = new URL(request.url);
+      // ChatGPT apps directory domain verification (plain-text token from OpenAI's dashboard).
+      if (url.pathname === "/.well-known/openai-apps-challenge") {
+        return env.OPENAI_APPS_CHALLENGE
+          ? new Response(env.OPENAI_APPS_CHALLENGE, { headers: { "Content-Type": "text/plain; charset=utf-8", "Cache-Control": "no-store" } })
+          : new Response("Not found", { status: 404, headers: { "Content-Type": "text/plain" } });
+      }
       if (url.pathname === MCP_ROUTE) {
         if (request.method === "OPTIONS") return await mcpPreflight(request, env, ctx);
         // Routing seam: a direct key never reaches the OAuth provider.
