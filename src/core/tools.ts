@@ -85,10 +85,13 @@ type Rec = Record<string, any>;
 const searchSchoolsSchema = z.object({
   q: z.string().min(1).optional().describe("Matches school name or city."),
   st: st.optional().describe("Two-letter state. Required unless you give districtId or a location search."),
-  city: z.string().optional(),
+  city: z.string().optional().describe("Schools in this city (exact city name). Use with st."),
   zip: z.string().regex(/^\d{5}$/).optional().describe("5-digit ZIP code."),
   districtId: z.string().regex(/^\d{7}$/).optional().describe("7-digit SchoolDigger district ID."),
-  level: z.enum(["Elementary", "Middle", "High", "Alt", "Public", "Private"]).optional(),
+  level: z
+    .enum(["Elementary", "Middle", "High", "Alt", "Public", "Private"])
+    .optional()
+    .describe("Elementary, Middle, High or Alt (alternative) schools; Public for all public schools; Private for private schools."),
   nearAddress: z
     .string()
     .min(5)
@@ -301,12 +304,12 @@ const getSchool: ToolDef<typeof getSchoolSchema> = {
 const searchDistrictsSchema = z.object({
   q: z.string().min(1).optional().describe("Matches district name or city."),
   st: st.optional().describe("Two-letter state. Required unless you give nearLatitude/nearLongitude."),
-  city: z.string().optional(),
-  zip: z.string().regex(/^\d{5}$/).optional(),
+  city: z.string().optional().describe("Districts in this city (exact city name). Use with st."),
+  zip: z.string().regex(/^\d{5}$/).optional().describe("5-digit ZIP code."),
   nearLatitude: z.number().min(-90).max(90).optional().describe("Pro and Enterprise plans. Use with nearLongitude."),
   nearLongitude: z.number().min(-180).max(180).optional().describe("Pro and Enterprise plans."),
   distanceMiles: z.number().int().min(1).max(50).optional().describe("Radius for a latitude/longitude search (API default 50)."),
-  sortBy: z.enum(["name", "distance", "rank"]).default("name"),
+  sortBy: z.enum(["name", "distance", "rank"]).default("name").describe("name, distance (latitude/longitude searches) or rank (best first)."),
   page,
   perPage,
 });
@@ -375,7 +378,7 @@ function rankYearEntry(history: Rec[] | undefined, year: number | undefined): Re
 }
 
 const schoolRankingsSchema = z.object({
-  st,
+  st: st.describe("Two-letter state, e.g. WA."),
   level: z.enum(["Elementary", "Middle", "High"]).describe("Ranking list: Elementary, Middle or High."),
   year: z.number().int().min(2000).max(2100).optional().describe("Ranking year (default: latest)."),
   page,
@@ -412,7 +415,7 @@ const schoolRankings: ToolDef<typeof schoolRankingsSchema> = {
 };
 
 const districtRankingsSchema = z.object({
-  st,
+  st: st.describe("Two-letter state, e.g. WA."),
   year: z.number().int().min(2000).max(2100).optional().describe("Ranking year (default: latest)."),
   page,
   perPage,

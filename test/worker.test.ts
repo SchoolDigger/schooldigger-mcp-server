@@ -89,6 +89,18 @@ describe("routing seam", () => {
     expect(logs).toContain(JSON.stringify({ event: "public_tools_list" }));
   });
 
+  it("every tool and every tool argument has a description (directories score these)", async () => {
+    const r = await mcp(h, {}, "tools/list");
+    const missing: string[] = [];
+    for (const t of r.msg.result.tools) {
+      if (!t.description) missing.push(t.name);
+      for (const [k, v] of Object.entries(t.inputSchema.properties ?? {})) {
+        if (!(v as { description?: string }).description) missing.push(`${t.name}.${k}`);
+      }
+    }
+    expect(missing).toEqual([]);
+  });
+
   it("no credentials: tool calls, other methods and batches are still refused with the OAuth 401", async () => {
     const calls = [
       await mcp(h, {}, "tools/call", { name: "about_data", arguments: {} }),
