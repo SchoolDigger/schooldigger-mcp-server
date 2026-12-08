@@ -76,6 +76,39 @@ async function serveMcp(
   return handler(request, env, ctx);
 }
 
+// ---------- public tool list ----------
+
+/** Largest body read when looking for an anonymous tools/list (a real one is about 60 bytes). */
+const PUBLIC_PEEK_BYTES = 4096;
+
+/**
+ * A request with no credentials whose body is a single JSON-RPC `tools/list` gets the tool list
+ * (directories such as mcptry ask for it without credentials). Everything else without credentials,
+ * `initialize` included, still gets the provider's 401, so OAuth clients start sign-in as before.
+ * The list is the same for every plan and no API or 3scale call is made.
+ */
+export async function isAnonymousToolsList(request: Request): Promise<boolean> {
+  if (request.method !== "POST" || request.headers.has("Authorization") || request.headers.has("X-API-Key")) return false;
+  const len = Number(request.headers.get("Content-Length") ?? "0");
+  if (len > PUBLIC_PEEK_BYTES) return false;
+  try {
+    const text = await request.clone().text();
+    if (text.length > PUBLIC_PEEK_BYTES) return false;
+    const msg = JSON.parse(text) as unknown;
+    return !!msg && typeof msg === "object" && !Array.isArray(msg) && (msg as { method?: unknown }).method === "tools/list";
+  } catch {
+    return false;
+  }
+}
+
+function servePublicToolsList(request: Request, env: Env, ctx: ExecutionContext): Promise<Response> {
+  logEvent({ event: "public_tools_list" });
+  // No key: only the single tools/list request checked above reaches this server, so no tool runs.
+  const api = new ApiClient({ baseUrl: env.API_BASE, appId: "", appKey: "" });
+  const handler = createMcpHandler(() => createServer({ api, tier: "Basic", mode: "header" }), { route: MCP_ROUTE, corsOptions: CORS });
+  return handler(request, env, ctx);
+}
+
 // ---------- direct-key mode (R7) ----------
 
 /** 401/429/503 for direct-key clients. */
@@ -261,6 +294,7 @@ export default {
         if (request.method === "OPTIONS") return await mcpPreflight(request, env, ctx);
         // Routing seam: a direct key never reaches the OAuth provider.
         if (request.headers.has("X-API-Key")) return await handleDirectKey(request, env, ctx);
+        if (await isAnonymousToolsList(request)) return await servePublicToolsList(request, env, ctx);
       }
       // RFC 9728 puts /mcp's metadata at /.well-known/oauth-protected-resource/mcp (what the 401
       // points to); the bare path is answered with the same document for clients that try it first.

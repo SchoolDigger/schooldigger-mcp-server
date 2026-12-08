@@ -71,11 +71,56 @@ describe("routing seam", () => {
   });
 
   it("no credentials: the provider's 401 with the resource_metadata pointer, plus the direct-key hint", async () => {
-    const r = await mcp(h, {}, "tools/list");
+    const r = await mcp(h, {}, "initialize", { protocolVersion: "2025-06-18", capabilities: {}, clientInfo: { name: "t", version: "1" } });
     expect(r.status).toBe(401);
     expect(r.headers.get("WWW-Authenticate")).toContain(`resource_metadata="${ORIGIN}/.well-known/oauth-protected-resource/mcp"`);
     expect(r.text).toMatch(/Missing SchoolDigger API key/);
     expect(threescaleCalls()).toBe(0);
+  });
+
+  it("no credentials: a lone tools/list gets the tool list, with no 3scale or API call", async () => {
+    const withKey = await mcp(h, header(KEYS.pro), "tools/list");
+    h.fetches.length = 0;
+    const r = await mcp(h, {}, "tools/list");
+    expect(r.status).toBe(200);
+    expect(r.msg.result.tools).toHaveLength(8);
+    expect(r.msg.result).toEqual(withKey.msg.result); // same list as a signed-in client sees
+    expect(h.fetches).toHaveLength(0);
+    expect(logs).toContain(JSON.stringify({ event: "public_tools_list" }));
+  });
+
+  it("no credentials: tool calls, other methods and batches are still refused with the OAuth 401", async () => {
+    const calls = [
+      await mcp(h, {}, "tools/call", { name: "about_data", arguments: {} }),
+      await mcp(h, {}, "tools/call", { name: "search_schools", arguments: { q: "Lincoln" } }),
+      await mcp(h, {}, "prompts/list"),
+      await mcp(h, {}, "ping"),
+    ];
+    for (const r of calls) {
+      expect(r.status).toBe(401);
+      expect(r.headers.get("WWW-Authenticate")).toContain("resource_metadata=");
+    }
+    const batch = await h.call("/mcp", {
+      method: "POST",
+      headers: { "Content-Type": "application/json", Accept: "application/json, text/event-stream" },
+      body: JSON.stringify([
+        { jsonrpc: "2.0", id: 1, method: "tools/list" },
+        { jsonrpc: "2.0", id: 2, method: "tools/call", params: { name: "about_data", arguments: {} } },
+      ]),
+    });
+    expect(batch.status).toBe(401);
+    const big = await h.call("/mcp", {
+      method: "POST",
+      headers: { "Content-Type": "application/json", Accept: "application/json, text/event-stream" },
+      body: JSON.stringify({ jsonrpc: "2.0", id: 1, method: "tools/list", params: { pad: "x".repeat(5000) } }),
+    });
+    expect(big.status).toBe(401);
+    expect(h.fetches).toHaveLength(0);
+  });
+
+  it("a bearer token on tools/list is still validated (no fallback to the public list)", async () => {
+    const r = await mcp(h, bearer("u:g:nope"), "tools/list");
+    expect(r.status).toBe(401);
   });
 
   it("a bad bearer token gets invalid_token from the provider", async () => {

@@ -33,6 +33,7 @@ export type LogEvent =
     }
   | { event: "auth"; channel: AuthChannel; outcome: AuthOutcome; plan?: string; app?: string }
   | { event: "oauth_error"; code: string; category: string; reason: string; status: number }
+  | { event: "public_tools_list" }
   | { event: "error"; where: string };
 
 export function logEvent(e: LogEvent): void {

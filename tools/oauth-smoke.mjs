@@ -79,8 +79,9 @@ async function tokenRequest(tokenEndpoint, body) {
 }
 
 async function main() {
-  // 1. Discovery from the 401.
-  const first = await mcp(undefined, "tools/list");
+  // 1. Discovery from the 401. Clients open with initialize; a lone tools/list without
+  //    credentials is answered on purpose (public tool list), so it can't be the probe.
+  const first = await mcp(undefined, "initialize", { protocolVersion: "2025-06-18", capabilities: {}, clientInfo: { name: "oauth-smoke", version: "1" } });
   const challenge = first.headers.get("www-authenticate") ?? "";
   const prmUrl = challenge.match(/resource_metadata="([^"]+)"/)?.[1];
   if (!check("1. 401 with resource_metadata", first.status === 401 && prmUrl, `HTTP ${first.status}`)) return finish();
