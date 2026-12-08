@@ -3,8 +3,15 @@
   "name": "com.schooldigger/mcp",
   "title": "SchoolDigger",
   "description": "U.S. K-12 school and district data: rankings, test scores, demographics, finance and outcomes.",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "websiteUrl": "https://developer.schooldigger.com/mcp",
+  "icons": [
+    {
+      "src": "https://cdn.schooldigger.com/images/misc/apple-touch-icon-180x180.png",
+      "mimeType": "image/png",
+      "sizes": ["180x180"]
+    }
+  ],
   "repository": { "url": "https://github.com/SchoolDigger/schooldigger-mcp-server", "source": "github" },
   "remotes": [
     {
